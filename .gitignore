@@ -1,0 +1,25 @@
+# 忽略不应版本控制的内容
+.clawhub/
+.openclaw/
+.env
+.learnings/
+cache/
+data/cache/
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*~
+
+# 临时文件
+*.log
+*.tmp
+*.bak
+
+# 配置（敏感信息）
+config/api_keys.env
