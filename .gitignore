@@ -1,10 +1,20 @@
-# 忽略不应版本控制的内容
+# 敏感/不应版本控制内容
 .clawhub/
 .openclaw/
 .env
 .learnings/
-cache/
-data/cache/
+
+# 老板隐私保护
+passwords.md
+passwords/
+*.env
+
+# 子项目独立仓库
+binance-quant/
+ai-drama-studio/
+WeChatRobot/
+高考志愿/
+skills/
 
 # 系统文件
 Thumbs.db
@@ -20,6 +30,41 @@ Thumbs.db
 *.log
 *.tmp
 *.bak
+cache/
 
-# 配置（敏感信息）
+# 大文件 / 可执行文件
+*.exe
+*.msi
+*.dmg
+*.zip
+*.tar.gz
+
+# 截图（避免污染仓库）
+*.png
+installer.png
+installer2.png
+installer3.png
+leave-form.png
+mouse-demo.png
+screenshot*.png
+ss*.png
+xianyu-*.png
+wps-*.png
+debug.log
+
+# Office文档
+*.docx
+*.xlsx
+
+# HTML缓存
+sina_fc3d.html
+
+# 数据缓存
+data/cache/
+
+# 配置文件含密钥
 config/api_keys.env
+
+# 已知非业务文件
+state/
+logs/
