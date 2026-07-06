@@ -1,0 +1,42 @@
+{
+  "id": "liangxia-heartbeat",
+  "name": "凉夏 Heartbeat",
+  "description": "凉夏的真长心跳 plugin - 监控主会话是否在真发微信，每 N 分钟汇报",
+  "contracts": {
+    "tools": ["liangxia_heartbeat_check", "liangxia_heartbeat_status"]
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "interval_minutes": {
+        "type": "number",
+        "default": 30,
+        "description": "心跳间隔（分钟）"
+      },
+      "warn_after_minutes": {
+        "type": "number",
+        "default": 25,
+        "description": "警告阈值（分钟）"
+      },
+      "alert_after_minutes": {
+        "type": "number",
+        "default": 30,
+        "description": "告警阈值（分钟）"
+      },
+      "memory_path": {
+        "type": "string",
+        "default": "D:/OpenClaw/data/.openclaw/workspace/memory",
+        "description": "memory 目录路径"
+      },
+      "log_path": {
+        "type": "string",
+        "default": "D:/OpenClaw/data/.openclaw/runtime/liangxia_heartbeat.log",
+        "description": "plugin 日志路径"
+      }
+    }
+  }
+}

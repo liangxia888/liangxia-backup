@@ -1,0 +1,2 @@
+[2026-06-11 19:09:46.180] [debug] [WCF] [log.hpp::69::Log::InitLogger] InitLogger with debug level
+[2026-06-11 19:09:46.180] [error] [WCF] [spy.cpp::27::Spy::Init] WCF 支持版本: 3.9.12.51，当前版本: 3.9.12.17

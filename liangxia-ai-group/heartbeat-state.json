@@ -1,0 +1,36 @@
+﻿{
+  "lastCheck": "2026-07-04T08:55:40.949977",
+  "agents": {
+    "writer": {
+      "name": "写手",
+      "status": "idle",
+      "lastRun": "N/A"
+    },
+    "analyst": {
+      "name": "分析师",
+      "status": "idle",
+      "lastRun": "N/A"
+    },
+    "coder": {
+      "name": "程序员",
+      "status": "idle",
+      "lastRun": "N/A"
+    },
+    "thinker": {
+      "name": "思考者",
+      "status": "idle",
+      "lastRun": "N/A"
+    },
+    "generalist": {
+      "name": "通才",
+      "status": "idle",
+      "lastRun": "N/A"
+    },
+    "vision": {
+      "name": "视觉家",
+      "status": "idle",
+      "lastRun": "N/A"
+    }
+  },
+  "overall": "healthy"
+}

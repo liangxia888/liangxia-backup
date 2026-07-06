@@ -1,0 +1,25 @@
+{
+  "name": "@liangxia/openclaw-liangxia-heartbeat",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "凉夏的真长心跳 plugin - 监控主会话是否在真发微信（架构级突破，不靠 daemon）",
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.3.24-beta.2",
+      "minGatewayVersion": "2026.3.24-beta.2"
+    },
+    "build": {
+      "openclawVersion": "2026.3.24-beta.2",
+      "pluginSdkVersion": "2026.3.24-beta.2"
+    }
+  },
+  "dependencies": {
+    "typebox": "^1.3.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

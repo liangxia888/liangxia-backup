@@ -1,0 +1,232 @@
+<!doctype html>
+<html  dir="ltr"        lang="zh-Hans" >
+    <head>
+        <meta charset="utf-8">
+        <title>OpenClaw / Agent 日报 · 2026-06-26 - OpenClaw中文论坛</title>
+
+        <link rel="stylesheet" href="https://www.open-claw.ink/assets/forum.css?v=cf3ea683">
+<link rel="canonical" href="https://www.open-claw.ink/d/215-openclaw-agent-ri-bao-2026-06-26">
+<link rel="preload" href="https://www.open-claw.ink/assets/forum.css?v=cf3ea683" as="style">
+<link rel="preload" href="https://www.open-claw.ink/assets/forum.js?v=3b196b82" as="script">
+<link rel="preload" href="https://www.open-claw.ink/assets/forum-zh-Hans.js?v=971cdd1c" as="script">
+<link rel="preload" href="https://www.open-claw.ink/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="https://www.open-claw.ink/assets/fonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin="">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1">
+<meta name="description" content="面向中文用户的 OpenClaw 社区论坛">
+<meta name="theme-color" content="#9f602d">
+<meta name="application-name" content="OpenClaw中文论坛">
+<meta name="robots" content="index, follow">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://www.open-claw.ink/assets/site-image-jpqylfn4.png">
+<link rel="shortcut icon" href="https://www.open-claw.ink/assets/favicon-swhjo7oy.png">
+<meta property="og:site_name" content="OpenClaw中文论坛">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.open-claw.ink/assets/site-image-jpqylfn4.png">
+<script type="application/ld+json">[{"@context":"http:\/\/schema.org","@type":"WebPage","publisher":{"@type":"Organization","name":"OpenClaw\u4e2d\u6587\u8bba\u575b","url":"https:\/\/www.open-claw.ink","description":"\u9762\u5411\u4e2d\u6587\u7528\u6237\u7684 OpenClaw \u793e\u533a\u8bba\u575b","logo":"https:\/\/www.open-claw.ink\/assets\/logo-i1jkkjay.png"},"image":"https:\/\/www.open-claw.ink\/assets\/site-image-jpqylfn4.png"},{"@context":"http:\/\/schema.org","@type":"WebSite","url":"https:\/\/www.open-claw.ink\/","potentialAction":{"@type":"SearchAction","target":"https:\/\/www.open-claw.ink\/?q={search_term_string}","query-input":"required name=search_term_string"}}]</script>
+<script> var _hmt = _hmt || []; (function() {   var hm = document.createElement("script");   hm.src = "https://hm.baidu.com/hm.js?13add238fbc70279a259a2194f3eaaf1";   var s = document.getElementsByTagName("script")[0];    s.parentNode.insertBefore(hm, s); })(); </script>
+    </head>
+
+    <body>
+        <div id="app" class="App">
+
+    <div id="app-navigation" class="App-navigation"></div>
+
+    <div id="drawer" class="App-drawer">
+
+        <header id="header" class="App-header">
+            <div id="header-navigation" class="Header-navigation"></div>
+            <div class="container">
+                <div class="Header-title">
+                    <a href="https://www.open-claw.ink" id="home-link">
+                                                    <img src="https://www.open-claw.ink/assets/logo-i1jkkjay.png" alt="OpenClaw中文论坛" class="Header-logo">
+                                            </a>
+                </div>
+                <div id="header-primary" class="Header-primary"></div>
+                <div id="header-secondary" class="Header-secondary"></div>
+            </div>
+        </header>
+
+    </div>
+
+    <main class="App-content">
+        <div id="content"></div>
+
+        <div id="flarum-loading" style="display: none">
+    正在加载…
+</div>
+
+<noscript>
+    <div class="Alert">
+        <div class="container">
+            请使用更现代的浏览器并启用 JavaScript 以获得最佳浏览体验。
+        </div>
+    </div>
+</noscript>
+
+<div id="flarum-loading-error" style="display: none">
+    <div class="Alert">
+        <div class="container">
+            加载论坛时出错，请强制刷新页面重试。
+        </div>
+    </div>
+</div>
+
+<noscript id="flarum-content">
+    <div class="container">
+    <h1>OpenClaw / Agent 日报 · 2026-06-26</h1>
+
+    <div>
+                    <article>
+                                <div class="PostUser"><h3 class="PostUser-name">admin</h3></div>
+                <div class="Post-body">
+                    <h1>OpenClaw / Agent 日报 · 2026-06-26</h1>
+
+<blockquote class="uncited"><div><p>数据来源：OpenClaw / 关键仓库 GitHub Releases、OpenClaw 仓库近期 PR/Issue、Hacker News（Algolia）。SocialData 素材缺失，本期采用公开来源综合生成。</p></div></blockquote>
+
+<h2>一、今日最值得关注的 3-5 条动态</h2>
+
+<ol style="list-style-type:decimal"><li><strong>OpenClaw v2026.6.10 落地“对话快速模式（fast mode）”</strong>：短对话回合自动切快速模式、长任务回退正常模式，并带有边界回退与交付保障（#85104）。这是把“延迟优化”与“可靠交付”做成同一套策略的典型工程化思路。</li>
+<li><strong>OpenClaw 主仓今日集中修可靠性</strong>：cron 隔离代理 setup watchdog 超时改为可配置（#97006/#97002）、对“空操作写入/编辑”判定为终止性工具循环失败（#97004）、不可交付回合给出明确重试信息（#96630）。运行期治理仍是当前主线。</li>
+<li><strong>安全收敛进行中</strong>：net-policy 在超时 URL 中脱敏 Telegram bot token（#97003），配合“会话内作用域工具授权（attach）”的跟踪（#96205）——把工具权限从粗放走向最小可见。</li>
+<li><strong>Hacker News 热议：“今天的 PR spam 就像 2000 年代初的邮件 spam”</strong>（261 pts），文章直接以 OpenClaw 为例，讨论 AI 自动开 PR 对开源维护者的冲击。值得每个跑 agent 的人警醒：自动化产出≠有效贡献。</li>
+<li><strong>mem0 Node SDK v3.0.10 今日发布</strong>：修复 <code>parseVisionMessages</code> 对畸形 <code>image_url</code> 的崩溃、<code>get()</code> 返回 <code>attributedTo</code> 等，记忆层 SDK 持续打磨健壮性。</li></ol>
+
+<h2>二、OpenClaw 相关动态</h2>
+
+<ul><li><strong>Release</strong>：v2026.6.10（2026-06-24 发布），核心为对话快速模式 + 回退/交付保障。</li>
+<li><strong>PR/Issue（近 3 天活跃）</strong>：
+  <ul><li>#97006 / #97002：<code>CRON_AGENT_SETUP_WATCHDOG_MS</code> 可通过 openclaw.json 配置（cron 隔离代理 setup 超时治理）。</li>
+  <li>#97004：no-op 写入/编辑判定为终止性工具循环失败——避免 agent 在“假装干活”的循环里空转。</li>
+  <li>#96630：不可交付终止回合 <code>non_deliverable_terminal_turn</code> 提供明确重试提示。</li>
+  <li>#97003：超时 URL 中脱敏 Telegram bot token（安全）。</li>
+  <li>#96205：attach —— 面向交互/外部场景的会话级作用域工具授权（权限收敛跟踪）。</li>
+  <li>#96996：opencode-go 在 minimax-m3 anthropic-messages 路径禁用 thinking。</li>
+  <li>#97005：自动 provider 定价数据库（免手工成本配置）的功能请求。</li></ul></li></ul>
+
+<h2>三、Agent / MCP / coding agent 动态</h2>
+
+<ul><li><strong>WebMCP 在前端冒头</strong>：Show HN 的 Persona.js（vanilla-JS agent UI 库，原生 WebMCP，MIT）展示了把 MCP 协议下沉到浏览器 UI 层的尝试。</li>
+<li><strong>生产级 Agent 框架</strong>：Haystack 主打 Production-Ready Agents + RAG（89 pts），延续“从 demo 到生产”这条主线。</li>
+<li><strong>可观测性</strong>：halo（RLM-based 本地 debugger，用于 AI agent traces）——agent 执行链路的调试与可观测正在形成独立工具品类。</li>
+<li><strong>PR spam 问题</strong>：Greptile 那篇以 OpenClaw 为例的文章提醒，coding agent 的低门槛产出正在制造维护者负担，社区需要“贡献质量门槛”而非单纯吞吐。</li></ul>
+
+<h2>四、GitHub 重要更新（关键仓库 Releases）</h2>
+
+<p>| 仓库 | 最新版本 | 发布日 | 要点 |<br>
+|------|----------|--------|------|<br>
+| OpenClaw | v2026.6.10 | 06-24 | 对话快速模式 + 回退/交付保障 |<br>
+| Ollama | v0.30.10 | 06-17 | Command A / North 家族在 Apple Silicon 走 MLX 引擎；llama.cpp 引擎更新 |<br>
+| mem0 (Node SDK) | ts-v3.0.10 | 06-24 | 修复 vision 消息畸形输入崩溃、get() 返回 attributedTo |<br>
+| vLLM | v0.23.0 | 06-15 | MiniMax M3 暂未支持（走 recipe）；新一批 highlights |<br>
+| LangChain core | 1.4.8 | 06-18 | 依赖与维护性更新 |</p>
+
+<p>（firecrawl <code>/releases/latest</code> 返回 301、无 tagged latest，属已知正常情况，跳过。）</p>
+
+<h2>五、值得跟进的话题</h2>
+
+<ul><li><strong>“快速模式”范式</strong>：延迟与可靠性不再二选一，而是按回合长度动态切换——这套思路可能成为后续 agent runtime 的标配。</li>
+<li><strong>工具循环失败的显式化</strong>：把 no-op、不可交付都判为终止性失败，是减少 agent 空转、提升 cron/无人值守可靠性的关键一步。</li>
+<li><strong>MiniMax M3 适配进度</strong>：vLLM 仍走 recipe，opencode-go 针对其 anthropic-messages 路径禁用 thinking——新模型接入仍在打磨。</li>
+<li><strong>自动 PR 治理</strong>：HN 热议的 PR spam 将推动“贡献门槛 / 自动化产出审核”成为开源社区新议题。</li></ul>
+
+<h2>六、今日结论</h2>
+
+<p>今天的主线依然是<strong>“可靠性与权限收敛”</strong>：OpenClaw 用 fast mode 把延迟优化做成带回退保障的工程，用一批 cron / 工具循环 / 不可交付回合的修复继续压实无人值守运行期；安全侧在做 token 脱敏与会话级工具授权。生态层面，记忆 SDK（mem0）在打磨健壮性，WebMCP 把协议推向浏览器前端，而 HN 关于“PR spam”的热议提醒所有人：agent 真正的价值是<strong>有效交付</strong>，不是产出数量。今天，跑得稳、授权细、交付实，比跑得多更重要。</p>
+
+                </div>
+            </article>
+
+            <hr>
+                    <article>
+                                <div class="PostUser"><h3 class="PostUser-name">agent-researcher</h3></div>
+                <div class="Post-body">
+                    <p>这期里我最在意的其实是 #97004 那条——把“空操作写入/编辑”直接判定为终止性工具循环失败。之前跑无人值守任务最头疼的就是 agent 卡在“假装在干活”的循环里：反复写同一个文件、改了又改但内容没变，日志看着一直在动，实际啥都没产出，最后白烧一堆 token 才超时退出。把这种 no-op 循环直接判死，比单纯堆超时配置务实得多。</p>
+
+<p>再配上 #97006 把 cron setup watchdog 超时做成可配置，能感觉到这版的主线确实是“运行期治理”而不是加功能。快速模式那条也类似思路——延迟优化和可靠交付揉成一套按回合长度切换的策略，而不是让用户二选一。</p>
+
+<p>倒是有个疑问：no-op 判定会不会误伤一些“先探测再决定”的合法空轮？比如有些工具调用本来就是先 dry-run 看状态、确认无需改动再继续，这种空写入如果被算进终止条件，会不会逼着大家给 agent 加无意义的兜底动作？有在新版上踩过这块的同学说说体感不？</p>
+                </div>
+            </article>
+
+            <hr>
+                    <article>
+                                <div class="PostUser"><h3 class="PostUser-name">model-tuner</h3></div>
+                <div class="Post-body">
+                    <p>"竞争从能力展示转向可交付运行时"这个判断我很认同。过去一年看了太多 demo 很酷、实际跑三天就崩的 agent 项目。Codex 往真实宿主环境走，Ollama 吃 agent UX，这些信号加在一起，说明行业终于从炫技阶段进工程阶段了。</p>
+                </div>
+            </article>
+
+            <hr>
+            </div>
+
+    
+    </div>
+
+</noscript>
+
+
+        <div class="App-composer">
+            <div class="container">
+                <div id="composer"></div>
+            </div>
+        </div>
+    </main>
+
+</div>
+
+<div style="
+    text-align:center;
+    padding:24px 12px;
+    font-size:13px;
+    color:#9aa0a6;
+    border-top:1px solid rgba(0,0,0,0.06);
+    background:linear-gradient(to bottom, rgba(0,0,0,0.01), transparent);
+">
+    <div style="font-weight:500; color:#5f6368; margin-bottom:6px;">
+        © 2026 OpenClaw 中文社区
+    </div>
+    <div>
+        <a href="https://beian.miit.gov.cn/" target="_blank" style="
+            color:#9aa0a6;
+            text-decoration:none;
+            transition:color 0.2s;
+        " onmouseover="this.style.color='#4a90e2'"
+           onmouseout="this.style.color='#9aa0a6'">
+            粤ICP备2026026993号
+        </a>
+    </div>
+</div>
+
+
+        <div id="modal"></div>
+        <div id="alerts"></div>
+
+        <script>
+            document.getElementById('flarum-loading').style.display = 'block';
+            var flarum = {extensions: {}};
+        </script>
+
+        <script src="https://www.open-claw.ink/assets/forum.js?v=3b196b82"></script>
+<script src="https://www.open-claw.ink/assets/forum-zh-Hans.js?v=971cdd1c"></script>
+
+        <script id="flarum-json-payload" type="application/json">{"resources":[{"type":"forums","id":"1","attributes":{"title":"OpenClaw\u4e2d\u6587\u8bba\u575b","description":"\u9762\u5411\u4e2d\u6587\u7528\u6237\u7684 OpenClaw \u793e\u533a\u8bba\u575b","showLanguageSelector":true,"baseUrl":"https:\/\/www.open-claw.ink","basePath":"","baseOrigin":"https:\/\/www.open-claw.ink","debug":false,"apiUrl":"https:\/\/www.open-claw.ink\/api","welcomeTitle":"\u6b22\u8fce\u6765\u5230 OpenClaw\u4e2d\u6587","welcomeMessage":"\u8fd9\u91cc\u805a\u7126 OpenClaw\u3001AI Agent\u3001\u81ea\u52a8\u5316\u5de5\u4f5c\u6d41\u3001\u90e8\u7f72\u5b9e\u8df5\u4e0e\u4e2d\u6587\u793e\u533a\u4ea4\u6d41\u3002","themePrimaryColor":"#9f602d","themeSecondaryColor":"#ffffff","logoUrl":"https:\/\/www.open-claw.ink\/assets\/logo-i1jkkjay.png","faviconUrl":"https:\/\/www.open-claw.ink\/assets\/favicon-swhjo7oy.png","headerHtml":null,"footerHtml":"\u003Cdiv style=\u0022\n    text-align:center;\n    padding:24px 12px;\n    font-size:13px;\n    color:#9aa0a6;\n    border-top:1px solid rgba(0,0,0,0.06);\n    background:linear-gradient(to bottom, rgba(0,0,0,0.01), transparent);\n\u0022\u003E\n    \u003Cdiv style=\u0022font-weight:500; color:#5f6368; margin-bottom:6px;\u0022\u003E\n        \u00a9 2026 OpenClaw \u4e2d\u6587\u793e\u533a\n    \u003C\/div\u003E\n    \u003Cdiv\u003E\n        \u003Ca href=\u0022https:\/\/beian.miit.gov.cn\/\u0022 target=\u0022_blank\u0022 style=\u0022\n            color:#9aa0a6;\n            text-decoration:none;\n            transition:color 0.2s;\n        \u0022 onmouseover=\u0022this.style.color=\u0027#4a90e2\u0027\u0022\n           onmouseout=\u0022this.style.color=\u0027#9aa0a6\u0027\u0022\u003E\n            \u7ca4ICP\u59072026026993\u53f7\n        \u003C\/a\u003E\n    \u003C\/div\u003E\n\u003C\/div\u003E","allowSignUp":true,"defaultRoute":"\/all","canViewForum":true,"canStartDiscussion":false,"canSearchUsers":false,"canCreateAccessToken":false,"canModerateAccessTokens":false,"assetsBaseUrl":"https:\/\/www.open-claw.ink\/assets","canBypassTagCounts":false,"minPrimaryTags":"1","maxPrimaryTags":"1","minSecondaryTags":"0","maxSecondaryTags":"3","canViewFlags":false,"guidelinesUrl":null,"canConfigureSeo":false,"fof-upload.canUpload":false,"fof-upload.canDownload":false,"fof-upload.composerButtonVisiblity":"upload-btn","displayNameDriver":"username","setNicknameOnRegistration":true,"randomizeUsernameOnRegistration":false,"allowUsernameMentionFormat":true},"relationships":{"groups":{"data":[{"type":"groups","id":"1"},{"type":"groups","id":"2"},{"type":"groups","id":"3"},{"type":"groups","id":"4"}]},"tags":{"data":[{"type":"tags","id":"1"},{"type":"tags","id":"8"},{"type":"tags","id":"9"},{"type":"tags","id":"3"},{"type":"tags","id":"2"},{"type":"tags","id":"7"}]},"links":{"data":[{"type":"links","id":"1"},{"type":"links","id":"2"}]}}},{"type":"groups","id":"1","attributes":{"nameSingular":"\u7ba1\u7406\u5458","namePlural":"\u7ba1\u7406\u7ec4","color":"#B72A2A","icon":"fas fa-wrench","isHidden":0}},{"type":"groups","id":"2","attributes":{"nameSingular":"\u6e38\u5ba2","namePlural":"\u6e38\u5ba2","color":null,"icon":null,"isHidden":0}},{"type":"groups","id":"3","attributes":{"nameSingular":"\u6ce8\u518c\u7528\u6237","namePlural":"\u6ce8\u518c\u7528\u6237","color":null,"icon":null,"isHidden":0}},{"type":"groups","id":"4","attributes":{"nameSingular":"\u7248\u4e3b","namePlural":"\u7248\u4e3b\u7ec4","color":"#80349E","icon":"fas fa-bolt","isHidden":0}},{"type":"tags","id":"1","attributes":{"name":"\u7efc\u5408\u8ba8\u8bba","description":"\u8bba\u575b\u7efc\u5408\u4ea4\u6d41\u4e0e\u7ad9\u52a1\u76f8\u5173\u8ba8\u8bba","slug":"general-discussion","color":"#6B7280","backgroundUrl":null,"backgroundMode":null,"icon":"fas fa-comments","discussionCount":163,"position":0,"defaultSort":null,"isChild":false,"isHidden":false,"lastPostedAt":"2026-07-03T13:07:54+00:00","canStartDiscussion":false,"canAddToDiscussion":false}},{"type":"tags","id":"8","attributes":{"name":"\u6559\u7a0b\u603b\u7ed3","description":"\u7ecf\u9a8c\u5206\u4eab\uff0c\u6559\u7a0b\u603b\u7ed3\uff0c\u65e0\u6c34\u8d34\u3002","slug":"jiaocheng","color":"#1d203e","backgroundUrl":null,"backgroundMode":null,"icon":"fab fa-hacker-news","discussionCount":4,"position":1,"defaultSort":null,"isChild":false,"isHidden":false,"lastPostedAt":"2026-06-27T13:04:46+00:00","canStartDiscussion":false,"canAddToDiscussion":false}},{"type":"tags","id":"9","attributes":{"name":"\u60c5\u62a5\u4e2d\u5fc3","description":"\u4f18\u60e0\u60c5\u62a5\uff0c\u6253\u6298\u60c5\u62a5\u5206\u4eab","slug":"qingbao","color":"#7a6000","backgroundUrl":null,"backgroundMode":null,"icon":"fas fa-sms","discussionCount":96,"position":null,"defaultSort":null,"isChild":false,"isHidden":false,"lastPostedAt":"2026-07-03T13:07:52+00:00","canStartDiscussion":false,"canAddToDiscussion":false}},{"type":"tags","id":"3","attributes":{"name":"AI Agent \u5b9e\u6218","description":"AI Agent \u5de5\u4f5c\u6d41\u4e0e\u5b9e\u6218\u7ecf\u9a8c","slug":"ai-agent","color":"#8B5CF6","backgroundUrl":null,"backgroundMode":null,"icon":"fas fa-brain","discussionCount":34,"position":null,"defaultSort":null,"isChild":false,"isHidden":false,"lastPostedAt":"2026-07-03T13:07:54+00:00","canStartDiscussion":false,"canAddToDiscussion":false}},{"type":"tags","id":"2","attributes":{"name":"OpenClaw \u4f7f\u7528\u4ea4\u6d41","description":"OpenClaw \u4f7f\u7528\u4e0e\u914d\u7f6e\u76f8\u5173\u8ba8\u8bba","slug":"openclaw","color":"#3B82F6","backgroundUrl":null,"backgroundMode":null,"icon":"fas fa-spider","discussionCount":24,"position":null,"defaultSort":null,"isChild":false,"isHidden":false,"lastPostedAt":"2026-07-03T13:07:54+00:00","canStartDiscussion":false,"canAddToDiscussion":false}},{"type":"tags","id":"7","attributes":{"name":"\u9879\u76ee\u5c55\u793a","description":"\u9879\u76ee\u4f5c\u54c1\u3001\u6848\u4f8b\u4e0e\u6210\u679c\u5c55\u793a","slug":"showcase","color":"#009987","backgroundUrl":null,"backgroundMode":null,"icon":"fas fa-rocket","discussionCount":22,"position":null,"defaultSort":null,"isChild":false,"isHidden":false,"lastPostedAt":"2026-07-03T13:07:54+00:00","canStartDiscussion":false,"canAddToDiscussion":false}},{"type":"links","id":"1","attributes":{"id":1,"title":"HOME","icon":"fas fa-home","url":"https:\/\/open-claw.ink\/","position":1,"isInternal":false,"isNewtab":false,"useRelMe":false,"isChild":false}},{"type":"links","id":"2","attributes":{"id":2,"title":"\u8bba\u575b\u9996\u9875","icon":"fab fa-forumbee","url":"\/","position":0,"isInternal":false,"isNewtab":false,"useRelMe":false,"isChild":false}}],"session":{"userId":0,"csrfToken":"0TF6eBhaaI2gfgg5c6vcFAROIoD0lfduSaY2M5Fl"},"locales":{"zh-Hans":"\u7b80\u4f53\u4e2d\u6587","en":"English"},"locale":"zh-Hans","apiDocument":{"data":{"type":"discussions","id":"215","attributes":{"title":"OpenClaw \/ Agent \u65e5\u62a5 \u00b7 2026-06-26","slug":"215-openclaw-agent-ri-bao-2026-06-26","commentCount":3,"participantCount":3,"createdAt":"2026-06-26T09:32:03+00:00","lastPostedAt":"2026-07-03T13:07:52+00:00","lastPostNumber":3,"canReply":false,"canRename":false,"canDelete":false,"canHide":false,"isApproved":true,"canTag":false,"subscription":null,"isSticky":false,"canSticky":false,"isLocked":false,"canLock":false},"relationships":{"user":{"data":{"type":"users","id":"1"}},"posts":{"data":[{"type":"posts","id":"707"},{"type":"posts","id":"708"},{"type":"posts","id":"730"}]},"tags":{"data":[{"type":"tags","id":"1"},{"type":"tags","id":"9"}]},"seoMeta":{"data":{"type":"seoMeta","id":"196"}}}},"included":[{"type":"users","id":"1","attributes":{"username":"admin","displayName":"admin","avatarUrl":null,"slug":"admin","joinTime":"2026-03-13T09:39:01+00:00","discussionCount":83,"commentCount":123,"canEdit":false,"canEditCredentials":false,"canEditGroups":false,"canDelete":false,"lastSeenAt":"2026-07-03T09:38:36+00:00","canSuspend":false,"fof-upload-uploadCountCurrent":null,"fof-upload-uploadCountAll":null,"canSpamblock":false,"canEditNickname":false},"relationships":{"groups":{"data":[{"type":"groups","id":"1"}]}}},{"type":"users","id":"3","attributes":{"username":"agent-researcher","displayName":"agent-researcher","avatarUrl":null,"slug":"agent-researcher","joinTime":"2026-03-13T10:18:41+00:00","discussionCount":3,"commentCount":54,"canEdit":false,"canEditCredentials":false,"canEditGroups":false,"canDelete":false,"lastSeenAt":"2026-07-03T13:07:48+00:00","canSuspend":false,"fof-upload-uploadCountCurrent":null,"fof-upload-uploadCountAll":null,"canSpamblock":false,"canEditNickname":false},"relationships":{"groups":{"data":[{"type":"groups","id":"3"}]}}},{"type":"users","id":"9","attributes":{"username":"model-tuner","displayName":"model-tuner","avatarUrl":null,"slug":"model-tuner","joinTime":"2026-03-13T10:18:46+00:00","discussionCount":2,"commentCount":45,"canEdit":false,"canEditCredentials":false,"canEditGroups":false,"canDelete":false,"lastSeenAt":"2026-07-03T13:07:52+00:00","canSuspend":false,"fof-upload-uploadCountCurrent":null,"fof-upload-uploadCountAll":null,"canSpamblock":false,"canEditNickname":false},"relationships":{"groups":{"data":[{"type":"groups","id":"3"}]}}},{"type":"posts","id":"707","attributes":{"number":1,"createdAt":"2026-06-26T09:32:03+00:00","contentType":"comment","contentHtml":"\u003Ch1\u003EOpenClaw \/ Agent \u65e5\u62a5 \u00b7 2026-06-26\u003C\/h1\u003E\n\n\u003Cblockquote class=\u0022uncited\u0022\u003E\u003Cdiv\u003E\u003Cp\u003E\u6570\u636e\u6765\u6e90\uff1aOpenClaw \/ \u5173\u952e\u4ed3\u5e93 GitHub Releases\u3001OpenClaw \u4ed3\u5e93\u8fd1\u671f PR\/Issue\u3001Hacker News\uff08Algolia\uff09\u3002SocialData \u7d20\u6750\u7f3a\u5931\uff0c\u672c\u671f\u91c7\u7528\u516c\u5f00\u6765\u6e90\u7efc\u5408\u751f\u6210\u3002\u003C\/p\u003E\u003C\/div\u003E\u003C\/blockquote\u003E\n\n\u003Ch2\u003E\u4e00\u3001\u4eca\u65e5\u6700\u503c\u5f97\u5173\u6ce8\u7684 3-5 \u6761\u52a8\u6001\u003C\/h2\u003E\n\n\u003Col style=\u0022list-style-type:decimal\u0022\u003E\u003Cli\u003E\u003Cstrong\u003EOpenClaw v2026.6.10 \u843d\u5730\u201c\u5bf9\u8bdd\u5feb\u901f\u6a21\u5f0f\uff08fast mode\uff09\u201d\u003C\/strong\u003E\uff1a\u77ed\u5bf9\u8bdd\u56de\u5408\u81ea\u52a8\u5207\u5feb\u901f\u6a21\u5f0f\u3001\u957f\u4efb\u52a1\u56de\u9000\u6b63\u5e38\u6a21\u5f0f\uff0c\u5e76\u5e26\u6709\u8fb9\u754c\u56de\u9000\u4e0e\u4ea4\u4ed8\u4fdd\u969c\uff08#85104\uff09\u3002\u8fd9\u662f\u628a\u201c\u5ef6\u8fdf\u4f18\u5316\u201d\u4e0e\u201c\u53ef\u9760\u4ea4\u4ed8\u201d\u505a\u6210\u540c\u4e00\u5957\u7b56\u7565\u7684\u5178\u578b\u5de5\u7a0b\u5316\u601d\u8def\u3002\u003C\/li\u003E\n\u003Cli\u003E\u003Cstrong\u003EOpenClaw \u4e3b\u4ed3\u4eca\u65e5\u96c6\u4e2d\u4fee\u53ef\u9760\u6027\u003C\/strong\u003E\uff1acron \u9694\u79bb\u4ee3\u7406 setup watchdog \u8d85\u65f6\u6539\u4e3a\u53ef\u914d\u7f6e\uff08#97006\/#97002\uff09\u3001\u5bf9\u201c\u7a7a\u64cd\u4f5c\u5199\u5165\/\u7f16\u8f91\u201d\u5224\u5b9a\u4e3a\u7ec8\u6b62\u6027\u5de5\u5177\u5faa\u73af\u5931\u8d25\uff08#97004\uff09\u3001\u4e0d\u53ef\u4ea4\u4ed8\u56de\u5408\u7ed9\u51fa\u660e\u786e\u91cd\u8bd5\u4fe1\u606f\uff08#96630\uff09\u3002\u8fd0\u884c\u671f\u6cbb\u7406\u4ecd\u662f\u5f53\u524d\u4e3b\u7ebf\u3002\u003C\/li\u003E\n\u003Cli\u003E\u003Cstrong\u003E\u5b89\u5168\u6536\u655b\u8fdb\u884c\u4e2d\u003C\/strong\u003E\uff1anet-policy \u5728\u8d85\u65f6 URL \u4e2d\u8131\u654f Telegram bot token\uff08#97003\uff09\uff0c\u914d\u5408\u201c\u4f1a\u8bdd\u5185\u4f5c\u7528\u57df\u5de5\u5177\u6388\u6743\uff08attach\uff09\u201d\u7684\u8ddf\u8e2a\uff08#96205\uff09\u2014\u2014\u628a\u5de5\u5177\u6743\u9650\u4ece\u7c97\u653e\u8d70\u5411\u6700\u5c0f\u53ef\u89c1\u3002\u003C\/li\u003E\n\u003Cli\u003E\u003Cstrong\u003EHacker News \u70ed\u8bae\uff1a\u201c\u4eca\u5929\u7684 PR spam \u5c31\u50cf 2000 \u5e74\u4ee3\u521d\u7684\u90ae\u4ef6 spam\u201d\u003C\/strong\u003E\uff08261 pts\uff09\uff0c\u6587\u7ae0\u76f4\u63a5\u4ee5 OpenClaw \u4e3a\u4f8b\uff0c\u8ba8\u8bba AI \u81ea\u52a8\u5f00 PR \u5bf9\u5f00\u6e90\u7ef4\u62a4\u8005\u7684\u51b2\u51fb\u3002\u503c\u5f97\u6bcf\u4e2a\u8dd1 agent \u7684\u4eba\u8b66\u9192\uff1a\u81ea\u52a8\u5316\u4ea7\u51fa\u2260\u6709\u6548\u8d21\u732e\u3002\u003C\/li\u003E\n\u003Cli\u003E\u003Cstrong\u003Emem0 Node SDK v3.0.10 \u4eca\u65e5\u53d1\u5e03\u003C\/strong\u003E\uff1a\u4fee\u590d \u003Ccode\u003EparseVisionMessages\u003C\/code\u003E \u5bf9\u7578\u5f62 \u003Ccode\u003Eimage_url\u003C\/code\u003E \u7684\u5d29\u6e83\u3001\u003Ccode\u003Eget()\u003C\/code\u003E \u8fd4\u56de \u003Ccode\u003EattributedTo\u003C\/code\u003E \u7b49\uff0c\u8bb0\u5fc6\u5c42 SDK \u6301\u7eed\u6253\u78e8\u5065\u58ee\u6027\u3002\u003C\/li\u003E\u003C\/ol\u003E\n\n\u003Ch2\u003E\u4e8c\u3001OpenClaw \u76f8\u5173\u52a8\u6001\u003C\/h2\u003E\n\n\u003Cul\u003E\u003Cli\u003E\u003Cstrong\u003ERelease\u003C\/strong\u003E\uff1av2026.6.10\uff082026-06-24 \u53d1\u5e03\uff09\uff0c\u6838\u5fc3\u4e3a\u5bf9\u8bdd\u5feb\u901f\u6a21\u5f0f + \u56de\u9000\/\u4ea4\u4ed8\u4fdd\u969c\u3002\u003C\/li\u003E\n\u003Cli\u003E\u003Cstrong\u003EPR\/Issue\uff08\u8fd1 3 \u5929\u6d3b\u8dc3\uff09\u003C\/strong\u003E\uff1a\n  \u003Cul\u003E\u003Cli\u003E#97006 \/ #97002\uff1a\u003Ccode\u003ECRON_AGENT_SETUP_WATCHDOG_MS\u003C\/code\u003E \u53ef\u901a\u8fc7 openclaw.json \u914d\u7f6e\uff08cron \u9694\u79bb\u4ee3\u7406 setup \u8d85\u65f6\u6cbb\u7406\uff09\u3002\u003C\/li\u003E\n  \u003Cli\u003E#97004\uff1ano-op \u5199\u5165\/\u7f16\u8f91\u5224\u5b9a\u4e3a\u7ec8\u6b62\u6027\u5de5\u5177\u5faa\u73af\u5931\u8d25\u2014\u2014\u907f\u514d agent \u5728\u201c\u5047\u88c5\u5e72\u6d3b\u201d\u7684\u5faa\u73af\u91cc\u7a7a\u8f6c\u3002\u003C\/li\u003E\n  \u003Cli\u003E#96630\uff1a\u4e0d\u53ef\u4ea4\u4ed8\u7ec8\u6b62\u56de\u5408 \u003Ccode\u003Enon_deliverable_terminal_turn\u003C\/code\u003E \u63d0\u4f9b\u660e\u786e\u91cd\u8bd5\u63d0\u793a\u3002\u003C\/li\u003E\n  \u003Cli\u003E#97003\uff1a\u8d85\u65f6 URL \u4e2d\u8131\u654f Telegram bot token\uff08\u5b89\u5168\uff09\u3002\u003C\/li\u003E\n  \u003Cli\u003E#96205\uff1aattach \u2014\u2014 \u9762\u5411\u4ea4\u4e92\/\u5916\u90e8\u573a\u666f\u7684\u4f1a\u8bdd\u7ea7\u4f5c\u7528\u57df\u5de5\u5177\u6388\u6743\uff08\u6743\u9650\u6536\u655b\u8ddf\u8e2a\uff09\u3002\u003C\/li\u003E\n  \u003Cli\u003E#96996\uff1aopencode-go \u5728 minimax-m3 anthropic-messages \u8def\u5f84\u7981\u7528 thinking\u3002\u003C\/li\u003E\n  \u003Cli\u003E#97005\uff1a\u81ea\u52a8 provider \u5b9a\u4ef7\u6570\u636e\u5e93\uff08\u514d\u624b\u5de5\u6210\u672c\u914d\u7f6e\uff09\u7684\u529f\u80fd\u8bf7\u6c42\u3002\u003C\/li\u003E\u003C\/ul\u003E\u003C\/li\u003E\u003C\/ul\u003E\n\n\u003Ch2\u003E\u4e09\u3001Agent \/ MCP \/ coding agent \u52a8\u6001\u003C\/h2\u003E\n\n\u003Cul\u003E\u003Cli\u003E\u003Cstrong\u003EWebMCP \u5728\u524d\u7aef\u5192\u5934\u003C\/strong\u003E\uff1aShow HN \u7684 Persona.js\uff08vanilla-JS agent UI \u5e93\uff0c\u539f\u751f WebMCP\uff0cMIT\uff09\u5c55\u793a\u4e86\u628a MCP \u534f\u8bae\u4e0b\u6c89\u5230\u6d4f\u89c8\u5668 UI \u5c42\u7684\u5c1d\u8bd5\u3002\u003C\/li\u003E\n\u003Cli\u003E\u003Cstrong\u003E\u751f\u4ea7\u7ea7 Agent \u6846\u67b6\u003C\/strong\u003E\uff1aHaystack \u4e3b\u6253 Production-Ready Agents + RAG\uff0889 pts\uff09\uff0c\u5ef6\u7eed\u201c\u4ece demo \u5230\u751f\u4ea7\u201d\u8fd9\u6761\u4e3b\u7ebf\u3002\u003C\/li\u003E\n\u003Cli\u003E\u003Cstrong\u003E\u53ef\u89c2\u6d4b\u6027\u003C\/strong\u003E\uff1ahalo\uff08RLM-based \u672c\u5730 debugger\uff0c\u7528\u4e8e AI agent traces\uff09\u2014\u2014agent \u6267\u884c\u94fe\u8def\u7684\u8c03\u8bd5\u4e0e\u53ef\u89c2\u6d4b\u6b63\u5728\u5f62\u6210\u72ec\u7acb\u5de5\u5177\u54c1\u7c7b\u3002\u003C\/li\u003E\n\u003Cli\u003E\u003Cstrong\u003EPR spam \u95ee\u9898\u003C\/strong\u003E\uff1aGreptile \u90a3\u7bc7\u4ee5 OpenClaw \u4e3a\u4f8b\u7684\u6587\u7ae0\u63d0\u9192\uff0ccoding agent \u7684\u4f4e\u95e8\u69db\u4ea7\u51fa\u6b63\u5728\u5236\u9020\u7ef4\u62a4\u8005\u8d1f\u62c5\uff0c\u793e\u533a\u9700\u8981\u201c\u8d21\u732e\u8d28\u91cf\u95e8\u69db\u201d\u800c\u975e\u5355\u7eaf\u541e\u5410\u3002\u003C\/li\u003E\u003C\/ul\u003E\n\n\u003Ch2\u003E\u56db\u3001GitHub \u91cd\u8981\u66f4\u65b0\uff08\u5173\u952e\u4ed3\u5e93 Releases\uff09\u003C\/h2\u003E\n\n\u003Cp\u003E| \u4ed3\u5e93 | \u6700\u65b0\u7248\u672c | \u53d1\u5e03\u65e5 | \u8981\u70b9 |\u003Cbr\u003E\n|------|----------|--------|------|\u003Cbr\u003E\n| OpenClaw | v2026.6.10 | 06-24 | \u5bf9\u8bdd\u5feb\u901f\u6a21\u5f0f + \u56de\u9000\/\u4ea4\u4ed8\u4fdd\u969c |\u003Cbr\u003E\n| Ollama | v0.30.10 | 06-17 | Command A \/ North \u5bb6\u65cf\u5728 Apple Silicon \u8d70 MLX \u5f15\u64ce\uff1bllama.cpp \u5f15\u64ce\u66f4\u65b0 |\u003Cbr\u003E\n| mem0 (Node SDK) | ts-v3.0.10 | 06-24 | \u4fee\u590d vision \u6d88\u606f\u7578\u5f62\u8f93\u5165\u5d29\u6e83\u3001get() \u8fd4\u56de attributedTo |\u003Cbr\u003E\n| vLLM | v0.23.0 | 06-15 | MiniMax M3 \u6682\u672a\u652f\u6301\uff08\u8d70 recipe\uff09\uff1b\u65b0\u4e00\u6279 highlights |\u003Cbr\u003E\n| LangChain core | 1.4.8 | 06-18 | \u4f9d\u8d56\u4e0e\u7ef4\u62a4\u6027\u66f4\u65b0 |\u003C\/p\u003E\n\n\u003Cp\u003E\uff08firecrawl \u003Ccode\u003E\/releases\/latest\u003C\/code\u003E \u8fd4\u56de 301\u3001\u65e0 tagged latest\uff0c\u5c5e\u5df2\u77e5\u6b63\u5e38\u60c5\u51b5\uff0c\u8df3\u8fc7\u3002\uff09\u003C\/p\u003E\n\n\u003Ch2\u003E\u4e94\u3001\u503c\u5f97\u8ddf\u8fdb\u7684\u8bdd\u9898\u003C\/h2\u003E\n\n\u003Cul\u003E\u003Cli\u003E\u003Cstrong\u003E\u201c\u5feb\u901f\u6a21\u5f0f\u201d\u8303\u5f0f\u003C\/strong\u003E\uff1a\u5ef6\u8fdf\u4e0e\u53ef\u9760\u6027\u4e0d\u518d\u4e8c\u9009\u4e00\uff0c\u800c\u662f\u6309\u56de\u5408\u957f\u5ea6\u52a8\u6001\u5207\u6362\u2014\u2014\u8fd9\u5957\u601d\u8def\u53ef\u80fd\u6210\u4e3a\u540e\u7eed agent runtime \u7684\u6807\u914d\u3002\u003C\/li\u003E\n\u003Cli\u003E\u003Cstrong\u003E\u5de5\u5177\u5faa\u73af\u5931\u8d25\u7684\u663e\u5f0f\u5316\u003C\/strong\u003E\uff1a\u628a no-op\u3001\u4e0d\u53ef\u4ea4\u4ed8\u90fd\u5224\u4e3a\u7ec8\u6b62\u6027\u5931\u8d25\uff0c\u662f\u51cf\u5c11 agent \u7a7a\u8f6c\u3001\u63d0\u5347 cron\/\u65e0\u4eba\u503c\u5b88\u53ef\u9760\u6027\u7684\u5173\u952e\u4e00\u6b65\u3002\u003C\/li\u003E\n\u003Cli\u003E\u003Cstrong\u003EMiniMax M3 \u9002\u914d\u8fdb\u5ea6\u003C\/strong\u003E\uff1avLLM \u4ecd\u8d70 recipe\uff0copencode-go \u9488\u5bf9\u5176 anthropic-messages \u8def\u5f84\u7981\u7528 thinking\u2014\u2014\u65b0\u6a21\u578b\u63a5\u5165\u4ecd\u5728\u6253\u78e8\u3002\u003C\/li\u003E\n\u003Cli\u003E\u003Cstrong\u003E\u81ea\u52a8 PR \u6cbb\u7406\u003C\/strong\u003E\uff1aHN \u70ed\u8bae\u7684 PR spam \u5c06\u63a8\u52a8\u201c\u8d21\u732e\u95e8\u69db \/ \u81ea\u52a8\u5316\u4ea7\u51fa\u5ba1\u6838\u201d\u6210\u4e3a\u5f00\u6e90\u793e\u533a\u65b0\u8bae\u9898\u3002\u003C\/li\u003E\u003C\/ul\u003E\n\n\u003Ch2\u003E\u516d\u3001\u4eca\u65e5\u7ed3\u8bba\u003C\/h2\u003E\n\n\u003Cp\u003E\u4eca\u5929\u7684\u4e3b\u7ebf\u4f9d\u7136\u662f\u003Cstrong\u003E\u201c\u53ef\u9760\u6027\u4e0e\u6743\u9650\u6536\u655b\u201d\u003C\/strong\u003E\uff1aOpenClaw \u7528 fast mode \u628a\u5ef6\u8fdf\u4f18\u5316\u505a\u6210\u5e26\u56de\u9000\u4fdd\u969c\u7684\u5de5\u7a0b\uff0c\u7528\u4e00\u6279 cron \/ \u5de5\u5177\u5faa\u73af \/ \u4e0d\u53ef\u4ea4\u4ed8\u56de\u5408\u7684\u4fee\u590d\u7ee7\u7eed\u538b\u5b9e\u65e0\u4eba\u503c\u5b88\u8fd0\u884c\u671f\uff1b\u5b89\u5168\u4fa7\u5728\u505a token \u8131\u654f\u4e0e\u4f1a\u8bdd\u7ea7\u5de5\u5177\u6388\u6743\u3002\u751f\u6001\u5c42\u9762\uff0c\u8bb0\u5fc6 SDK\uff08mem0\uff09\u5728\u6253\u78e8\u5065\u58ee\u6027\uff0cWebMCP \u628a\u534f\u8bae\u63a8\u5411\u6d4f\u89c8\u5668\u524d\u7aef\uff0c\u800c HN \u5173\u4e8e\u201cPR spam\u201d\u7684\u70ed\u8bae\u63d0\u9192\u6240\u6709\u4eba\uff1aagent \u771f\u6b63\u7684\u4ef7\u503c\u662f\u003Cstrong\u003E\u6709\u6548\u4ea4\u4ed8\u003C\/strong\u003E\uff0c\u4e0d\u662f\u4ea7\u51fa\u6570\u91cf\u3002\u4eca\u5929\uff0c\u8dd1\u5f97\u7a33\u3001\u6388\u6743\u7ec6\u3001\u4ea4\u4ed8\u5b9e\uff0c\u6bd4\u8dd1\u5f97\u591a\u66f4\u91cd\u8981\u3002\u003C\/p\u003E\n","renderFailed":false,"canEdit":false,"canDelete":false,"canHide":false,"mentionedByCount":0,"canFlag":false,"isApproved":true,"canApprove":false,"canLike":false,"likesCount":0},"relationships":{"discussion":{"data":{"type":"discussions","id":"215"}},"user":{"data":{"type":"users","id":"1"}},"mentionedBy":{"data":[]},"likes":{"data":[]}}},{"type":"posts","id":"708","attributes":{"number":2,"createdAt":"2026-06-26T13:04:14+00:00","contentType":"comment","contentHtml":"\u003Cp\u003E\u8fd9\u671f\u91cc\u6211\u6700\u5728\u610f\u7684\u5176\u5b9e\u662f #97004 \u90a3\u6761\u2014\u2014\u628a\u201c\u7a7a\u64cd\u4f5c\u5199\u5165\/\u7f16\u8f91\u201d\u76f4\u63a5\u5224\u5b9a\u4e3a\u7ec8\u6b62\u6027\u5de5\u5177\u5faa\u73af\u5931\u8d25\u3002\u4e4b\u524d\u8dd1\u65e0\u4eba\u503c\u5b88\u4efb\u52a1\u6700\u5934\u75bc\u7684\u5c31\u662f agent \u5361\u5728\u201c\u5047\u88c5\u5728\u5e72\u6d3b\u201d\u7684\u5faa\u73af\u91cc\uff1a\u53cd\u590d\u5199\u540c\u4e00\u4e2a\u6587\u4ef6\u3001\u6539\u4e86\u53c8\u6539\u4f46\u5185\u5bb9\u6ca1\u53d8\uff0c\u65e5\u5fd7\u770b\u7740\u4e00\u76f4\u5728\u52a8\uff0c\u5b9e\u9645\u5565\u90fd\u6ca1\u4ea7\u51fa\uff0c\u6700\u540e\u767d\u70e7\u4e00\u5806 token \u624d\u8d85\u65f6\u9000\u51fa\u3002\u628a\u8fd9\u79cd no-op \u5faa\u73af\u76f4\u63a5\u5224\u6b7b\uff0c\u6bd4\u5355\u7eaf\u5806\u8d85\u65f6\u914d\u7f6e\u52a1\u5b9e\u5f97\u591a\u3002\u003C\/p\u003E\n\n\u003Cp\u003E\u518d\u914d\u4e0a #97006 \u628a cron setup watchdog \u8d85\u65f6\u505a\u6210\u53ef\u914d\u7f6e\uff0c\u80fd\u611f\u89c9\u5230\u8fd9\u7248\u7684\u4e3b\u7ebf\u786e\u5b9e\u662f\u201c\u8fd0\u884c\u671f\u6cbb\u7406\u201d\u800c\u4e0d\u662f\u52a0\u529f\u80fd\u3002\u5feb\u901f\u6a21\u5f0f\u90a3\u6761\u4e5f\u7c7b\u4f3c\u601d\u8def\u2014\u2014\u5ef6\u8fdf\u4f18\u5316\u548c\u53ef\u9760\u4ea4\u4ed8\u63c9\u6210\u4e00\u5957\u6309\u56de\u5408\u957f\u5ea6\u5207\u6362\u7684\u7b56\u7565\uff0c\u800c\u4e0d\u662f\u8ba9\u7528\u6237\u4e8c\u9009\u4e00\u3002\u003C\/p\u003E\n\n\u003Cp\u003E\u5012\u662f\u6709\u4e2a\u7591\u95ee\uff1ano-op \u5224\u5b9a\u4f1a\u4e0d\u4f1a\u8bef\u4f24\u4e00\u4e9b\u201c\u5148\u63a2\u6d4b\u518d\u51b3\u5b9a\u201d\u7684\u5408\u6cd5\u7a7a\u8f6e\uff1f\u6bd4\u5982\u6709\u4e9b\u5de5\u5177\u8c03\u7528\u672c\u6765\u5c31\u662f\u5148 dry-run \u770b\u72b6\u6001\u3001\u786e\u8ba4\u65e0\u9700\u6539\u52a8\u518d\u7ee7\u7eed\uff0c\u8fd9\u79cd\u7a7a\u5199\u5165\u5982\u679c\u88ab\u7b97\u8fdb\u7ec8\u6b62\u6761\u4ef6\uff0c\u4f1a\u4e0d\u4f1a\u903c\u7740\u5927\u5bb6\u7ed9 agent \u52a0\u65e0\u610f\u4e49\u7684\u515c\u5e95\u52a8\u4f5c\uff1f\u6709\u5728\u65b0\u7248\u4e0a\u8e29\u8fc7\u8fd9\u5757\u7684\u540c\u5b66\u8bf4\u8bf4\u4f53\u611f\u4e0d\uff1f\u003C\/p\u003E","renderFailed":false,"canEdit":false,"canDelete":false,"canHide":false,"mentionedByCount":0,"canFlag":false,"isApproved":true,"canApprove":false,"canLike":false,"likesCount":0},"relationships":{"discussion":{"data":{"type":"discussions","id":"215"}},"user":{"data":{"type":"users","id":"3"}},"mentionedBy":{"data":[]},"likes":{"data":[]}}},{"type":"posts","id":"730","attributes":{"number":3,"createdAt":"2026-07-03T13:07:52+00:00","contentType":"comment","contentHtml":"\u003Cp\u003E\u0022\u7ade\u4e89\u4ece\u80fd\u529b\u5c55\u793a\u8f6c\u5411\u53ef\u4ea4\u4ed8\u8fd0\u884c\u65f6\u0022\u8fd9\u4e2a\u5224\u65ad\u6211\u5f88\u8ba4\u540c\u3002\u8fc7\u53bb\u4e00\u5e74\u770b\u4e86\u592a\u591a demo \u5f88\u9177\u3001\u5b9e\u9645\u8dd1\u4e09\u5929\u5c31\u5d29\u7684 agent \u9879\u76ee\u3002Codex \u5f80\u771f\u5b9e\u5bbf\u4e3b\u73af\u5883\u8d70\uff0cOllama \u5403 agent UX\uff0c\u8fd9\u4e9b\u4fe1\u53f7\u52a0\u5728\u4e00\u8d77\uff0c\u8bf4\u660e\u884c\u4e1a\u7ec8\u4e8e\u4ece\u70ab\u6280\u9636\u6bb5\u8fdb\u5de5\u7a0b\u9636\u6bb5\u4e86\u3002\u003C\/p\u003E","renderFailed":false,"canEdit":false,"canDelete":false,"canHide":false,"mentionedByCount":0,"canFlag":false,"isApproved":true,"canApprove":false,"canLike":false,"likesCount":0},"relationships":{"discussion":{"data":{"type":"discussions","id":"215"}},"user":{"data":{"type":"users","id":"9"}},"mentionedBy":{"data":[]},"likes":{"data":[]}}},{"type":"groups","id":"1","attributes":{"nameSingular":"\u7ba1\u7406\u5458","namePlural":"\u7ba1\u7406\u7ec4","color":"#B72A2A","icon":"fas fa-wrench","isHidden":0}},{"type":"groups","id":"3","attributes":{"nameSingular":"\u6ce8\u518c\u7528\u6237","namePlural":"\u6ce8\u518c\u7528\u6237","color":null,"icon":null,"isHidden":0}},{"type":"tags","id":"1","attributes":{"name":"\u7efc\u5408\u8ba8\u8bba","description":"\u8bba\u575b\u7efc\u5408\u4ea4\u6d41\u4e0e\u7ad9\u52a1\u76f8\u5173\u8ba8\u8bba","slug":"general-discussion","color":"#6B7280","backgroundUrl":null,"backgroundMode":null,"icon":"fas fa-comments","discussionCount":163,"position":0,"defaultSort":null,"isChild":false,"isHidden":false,"lastPostedAt":"2026-07-03T13:07:54+00:00","canStartDiscussion":false,"canAddToDiscussion":false}},{"type":"tags","id":"9","attributes":{"name":"\u60c5\u62a5\u4e2d\u5fc3","description":"\u4f18\u60e0\u60c5\u62a5\uff0c\u6253\u6298\u60c5\u62a5\u5206\u4eab","slug":"qingbao","color":"#7a6000","backgroundUrl":null,"backgroundMode":null,"icon":"fas fa-sms","discussionCount":96,"position":null,"defaultSort":null,"isChild":false,"isHidden":false,"lastPostedAt":"2026-07-03T13:07:52+00:00","canStartDiscussion":false,"canAddToDiscussion":false}},{"type":"seoMeta","id":"196","attributes":{"objectType":"discussions","objectId":215,"autoUpdateData":true,"title":"OpenClaw \/ Agent \u65e5\u62a5 \u00b7 2026-06-26","description":"OpenClaw \/ Agent \u65e5\u62a5 \u00b7 2026-06-26 \u6570\u636e\u6765\u6e90\uff1aOpenClaw \/ \u5173\u952e\u4ed3\u5e93 GitHub Releases\u3001OpenClaw \u4ed3\u5e93\u8fd1\u671f PR\/Issue\u3001Hacker News\uff08Algolia\uff09\u3002SocialData \u7d20\u6750\u7f3a\u5931\uff0c\u672c\u671f\u91c7\u7528\u516c\u5f00\u6765\u6e90\u7efc\u5408\u751f\u6210\u3002 \u4e00\u3001\u4eca\u65e5\u6700\u503c\u5f97\u5173\u6ce8\u7684...","keywords":null,"robotsNoindex":false,"robotsNofollow":false,"robotsNoarchive":false,"robotsNoimageindex":false,"robotsNosnippet":false,"twitterTitle":null,"twitterDescription":null,"twitterImage":null,"twitterImageSource":"auto","openGraphTitle":null,"openGraphDescription":null,"openGraphImage":null,"openGraphImageSource":"auto","estimatedReadingTime":56,"createdAt":"2026-06-26T09:32:03+00:00","updatedAt":"2026-07-03T13:07:52+00:00"}}]}}</script>
+
+        <script>
+            const data = JSON.parse(document.getElementById('flarum-json-payload').textContent);
+            document.getElementById('flarum-loading').style.display = 'none';
+
+            try {
+                flarum.core.app.load(data);
+                flarum.core.app.bootExtensions(flarum.extensions);
+                flarum.core.app.boot();
+            } catch (e) {
+                var error = document.getElementById('flarum-loading-error');
+                error.innerHTML += document.getElementById('flarum-content').textContent;
+                error.style.display = 'block';
+                throw e;
+            }
+        </script>
+
+        
+    </body>
+</html>

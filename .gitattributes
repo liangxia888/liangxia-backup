@@ -1,0 +1,14 @@
+# liangxia-backup: Auto-backup of LiangXia core configs and memory
+# Updated: 2026-07-06
+
+# What this repo contains:
+# - Memory files (MEMORY.md, memory/YYYY-MM-DD.md)
+# - Key config files (TOOLS.md, AGENTS.md, SOUL.md, IDENTITY.md, USER.md, HEARTBEAT.md)
+# - Active scripts (scripts/)
+# - Selected skills (knowledge)
+
+# Backup strategy:
+# - Manual weekly full backup + automated daily incremental
+# - Backed up by LiangXia AI assistant on behalf of boss Li Yang
+
+# Credentials: Stored separately, never committed

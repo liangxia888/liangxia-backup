@@ -1,0 +1,514 @@
+[2026-07-03T21:32:12.6680888+08:00] ERROR: ����Ķ�����Ч��ӦΪ��:����}���� (101): {
+  "schema": "wechat-commands/v1",
+  "description": "老板从微信发指令的入口文件。bridge 脚本�?0秒轮询�?,
+  "howToUse": "�?commands 数组里加一个对象，status 设为 pending，type 可�?screenshot/exec/click/type/script",
+  "examples": [
+    {
+      "id": "cmd-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {},
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    },
+    {
+      "id": "cmd-002",
+      "type": "exec",
+      "status": "pending",
+      "params": { "command": "Get-Process | Select-Object -First 5" },
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    }
+  ],
+  "commands": []
+}
+
+[2026-07-03T21:32:17.6891232+08:00] ERROR: ����Ķ�����Ч��ӦΪ��:����}���� (101): {
+  "schema": "wechat-commands/v1",
+  "description": "老板从微信发指令的入口文件。bridge 脚本�?0秒轮询�?,
+  "howToUse": "�?commands 数组里加一个对象，status 设为 pending，type 可�?screenshot/exec/click/type/script",
+  "examples": [
+    {
+      "id": "cmd-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {},
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    },
+    {
+      "id": "cmd-002",
+      "type": "exec",
+      "status": "pending",
+      "params": { "command": "Get-Process | Select-Object -First 5" },
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    }
+  ],
+  "commands": []
+}
+
+[2026-07-03T21:32:22.7066533+08:00] ERROR: ����Ķ�����Ч��ӦΪ��:����}���� (101): {
+  "schema": "wechat-commands/v1",
+  "description": "老板从微信发指令的入口文件。bridge 脚本�?0秒轮询�?,
+  "howToUse": "�?commands 数组里加一个对象，status 设为 pending，type 可�?screenshot/exec/click/type/script",
+  "examples": [
+    {
+      "id": "cmd-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {},
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    },
+    {
+      "id": "cmd-002",
+      "type": "exec",
+      "status": "pending",
+      "params": { "command": "Get-Process | Select-Object -First 5" },
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    }
+  ],
+  "commands": []
+}
+
+[2026-07-03T21:32:27.7377174+08:00] ERROR: ����Ķ�����Ч��ӦΪ��:����}���� (101): {
+  "schema": "wechat-commands/v1",
+  "description": "老板从微信发指令的入口文件。bridge 脚本�?0秒轮询�?,
+  "howToUse": "�?commands 数组里加一个对象，status 设为 pending，type 可�?screenshot/exec/click/type/script",
+  "examples": [
+    {
+      "id": "cmd-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {},
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    },
+    {
+      "id": "cmd-002",
+      "type": "exec",
+      "status": "pending",
+      "params": { "command": "Get-Process | Select-Object -First 5" },
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    }
+  ],
+  "commands": []
+}
+
+[2026-07-03T21:32:32.7831434+08:00] ERROR: ����Ķ�����Ч��ӦΪ��:����}���� (104): {
+  "schema": "wechat-commands/v1",
+  "description": "老板从微信发指令的入口文件。bridge 脚本�?0秒轮询�?,
+  "howToUse": "�?commands 数组里加一个对象，status 设为 pending，type 可�?screenshot/exec/click/type/script",
+  "examples": [
+    {
+      "id": "cmd-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {},
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    },
+    {
+      "id": "cmd-002",
+      "type": "exec",
+      "status": "pending",
+      "params": {
+        "command": "Get-Process | Select-Object -First 5"
+      },
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    }
+  ],
+  "commands": [
+    {
+      "id": "test-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {}
+    }
+  ]
+}
+[2026-07-03T21:32:37.7930629+08:00] ERROR: ����Ķ�����Ч��ӦΪ��:����}���� (104): {
+  "schema": "wechat-commands/v1",
+  "description": "老板从微信发指令的入口文件。bridge 脚本�?0秒轮询�?,
+  "howToUse": "�?commands 数组里加一个对象，status 设为 pending，type 可�?screenshot/exec/click/type/script",
+  "examples": [
+    {
+      "id": "cmd-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {},
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    },
+    {
+      "id": "cmd-002",
+      "type": "exec",
+      "status": "pending",
+      "params": {
+        "command": "Get-Process | Select-Object -First 5"
+      },
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    }
+  ],
+  "commands": [
+    {
+      "id": "test-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {}
+    }
+  ]
+}
+[2026-07-03T21:32:42.8020825+08:00] ERROR: ����Ķ�����Ч��ӦΪ��:����}���� (104): {
+  "schema": "wechat-commands/v1",
+  "description": "老板从微信发指令的入口文件。bridge 脚本�?0秒轮询�?,
+  "howToUse": "�?commands 数组里加一个对象，status 设为 pending，type 可�?screenshot/exec/click/type/script",
+  "examples": [
+    {
+      "id": "cmd-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {},
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    },
+    {
+      "id": "cmd-002",
+      "type": "exec",
+      "status": "pending",
+      "params": {
+        "command": "Get-Process | Select-Object -First 5"
+      },
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    }
+  ],
+  "commands": [
+    {
+      "id": "test-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {}
+    }
+  ]
+}
+[2026-07-03T21:32:47.8211346+08:00] ERROR: ����Ķ�����Ч��ӦΪ��:����}���� (104): {
+  "schema": "wechat-commands/v1",
+  "description": "老板从微信发指令的入口文件。bridge 脚本�?0秒轮询�?,
+  "howToUse": "�?commands 数组里加一个对象，status 设为 pending，type 可�?screenshot/exec/click/type/script",
+  "examples": [
+    {
+      "id": "cmd-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {},
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    },
+    {
+      "id": "cmd-002",
+      "type": "exec",
+      "status": "pending",
+      "params": {
+        "command": "Get-Process | Select-Object -First 5"
+      },
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    }
+  ],
+  "commands": [
+    {
+      "id": "test-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {}
+    }
+  ]
+}
+[2026-07-03T21:32:52.8323574+08:00] ERROR: ����Ķ�����Ч��ӦΪ��:����}���� (104): {
+  "schema": "wechat-commands/v1",
+  "description": "老板从微信发指令的入口文件。bridge 脚本�?0秒轮询�?,
+  "howToUse": "�?commands 数组里加一个对象，status 设为 pending，type 可�?screenshot/exec/click/type/script",
+  "examples": [
+    {
+      "id": "cmd-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {},
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    },
+    {
+      "id": "cmd-002",
+      "type": "exec",
+      "status": "pending",
+      "params": {
+        "command": "Get-Process | Select-Object -First 5"
+      },
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    }
+  ],
+  "commands": [
+    {
+      "id": "test-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {}
+    }
+  ]
+}
+[2026-07-03T21:32:57.8393723+08:00] ERROR: ����Ķ�����Ч��ӦΪ��:����}���� (104): {
+  "schema": "wechat-commands/v1",
+  "description": "老板从微信发指令的入口文件。bridge 脚本�?0秒轮询�?,
+  "howToUse": "�?commands 数组里加一个对象，status 设为 pending，type 可�?screenshot/exec/click/type/script",
+  "examples": [
+    {
+      "id": "cmd-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {},
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    },
+    {
+      "id": "cmd-002",
+      "type": "exec",
+      "status": "pending",
+      "params": {
+        "command": "Get-Process | Select-Object -First 5"
+      },
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    }
+  ],
+  "commands": [
+    {
+      "id": "test-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {}
+    }
+  ]
+}
+[2026-07-03T21:33:02.8534219+08:00] ERROR: ����Ķ�����Ч��ӦΪ��:����}���� (104): {
+  "schema": "wechat-commands/v1",
+  "description": "老板从微信发指令的入口文件。bridge 脚本�?0秒轮询�?,
+  "howToUse": "�?commands 数组里加一个对象，status 设为 pending，type 可�?screenshot/exec/click/type/script",
+  "examples": [
+    {
+      "id": "cmd-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {},
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    },
+    {
+      "id": "cmd-002",
+      "type": "exec",
+      "status": "pending",
+      "params": {
+        "command": "Get-Process | Select-Object -First 5"
+      },
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    }
+  ],
+  "commands": [
+    {
+      "id": "test-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {}
+    }
+  ]
+}
+[2026-07-03T21:33:07.8705411+08:00] ERROR: ����Ķ�����Ч��ӦΪ��:����}���� (104): {
+  "schema": "wechat-commands/v1",
+  "description": "老板从微信发指令的入口文件。bridge 脚本�?0秒轮询�?,
+  "howToUse": "�?commands 数组里加一个对象，status 设为 pending，type 可�?screenshot/exec/click/type/script",
+  "examples": [
+    {
+      "id": "cmd-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {},
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    },
+    {
+      "id": "cmd-002",
+      "type": "exec",
+      "status": "pending",
+      "params": {
+        "command": "Get-Process | Select-Object -First 5"
+      },
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    }
+  ],
+  "commands": [
+    {
+      "id": "test-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {}
+    }
+  ]
+}
+[2026-07-03T21:33:12.8773450+08:00] ERROR: ����Ķ�����Ч��ӦΪ��:����}���� (104): {
+  "schema": "wechat-commands/v1",
+  "description": "老板从微信发指令的入口文件。bridge 脚本�?0秒轮询�?,
+  "howToUse": "�?commands 数组里加一个对象，status 设为 pending，type 可�?screenshot/exec/click/type/script",
+  "examples": [
+    {
+      "id": "cmd-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {},
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    },
+    {
+      "id": "cmd-002",
+      "type": "exec",
+      "status": "pending",
+      "params": {
+        "command": "Get-Process | Select-Object -First 5"
+      },
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    }
+  ],
+  "commands": [
+    {
+      "id": "test-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {}
+    }
+  ]
+}
+[2026-07-03T21:33:17.1592555+08:00] Bridge started PID=20876
+[2026-07-03T21:33:17.2431323+08:00] ERROR: 传入的对象无效，应为“:”或“}”。 (104): {
+  "schema": "wechat-commands/v1",
+  "description": "鑰佹澘浠庡井淇″彂鎸囦护鐨勫叆鍙ｆ枃浠躲€俠ridge 鑴氭湰姣?0绉掕疆璇€?,
+  "howToUse": "鍦?commands 鏁扮粍閲屽姞涓€涓璞★紝status 璁句负 pending锛宼ype 鍙€?screenshot/exec/click/type/script",
+  "examples": [
+    {
+      "id": "cmd-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {},
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    },
+    {
+      "id": "cmd-002",
+      "type": "exec",
+      "status": "pending",
+      "params": {
+        "command": "Get-Process | Select-Object -First 5"
+      },
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    }
+  ],
+  "commands": [
+    {
+      "id": "test-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {}
+    }
+  ]
+}
+[2026-07-03T21:33:22.2542359+08:00] ERROR: 传入的对象无效，应为“:”或“}”。 (104): {
+  "schema": "wechat-commands/v1",
+  "description": "鑰佹澘浠庡井淇″彂鎸囦护鐨勫叆鍙ｆ枃浠躲€俠ridge 鑴氭湰姣?0绉掕疆璇€?,
+  "howToUse": "鍦?commands 鏁扮粍閲屽姞涓€涓璞★紝status 璁句负 pending锛宼ype 鍙€?screenshot/exec/click/type/script",
+  "examples": [
+    {
+      "id": "cmd-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {},
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    },
+    {
+      "id": "cmd-002",
+      "type": "exec",
+      "status": "pending",
+      "params": {
+        "command": "Get-Process | Select-Object -First 5"
+      },
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    }
+  ],
+  "commands": [
+    {
+      "id": "test-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {}
+    }
+  ]
+}
+[2026-07-03T21:33:27.2689676+08:00] ERROR: 传入的对象无效，应为“:”或“}”。 (104): {
+  "schema": "wechat-commands/v1",
+  "description": "鑰佹澘浠庡井淇″彂鎸囦护鐨勫叆鍙ｆ枃浠躲€俠ridge 鑴氭湰姣?0绉掕疆璇€?,
+  "howToUse": "鍦?commands 鏁扮粍閲屽姞涓€涓璞★紝status 璁句负 pending锛宼ype 鍙€?screenshot/exec/click/type/script",
+  "examples": [
+    {
+      "id": "cmd-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {},
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    },
+    {
+      "id": "cmd-002",
+      "type": "exec",
+      "status": "pending",
+      "params": {
+        "command": "Get-Process | Select-Object -First 5"
+      },
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    }
+  ],
+  "commands": [
+    {
+      "id": "test-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {}
+    }
+  ]
+}
+[2026-07-03T21:33:32.3036333+08:00] ERROR: 传入的对象无效，应为“:”或“}”。 (104): {
+  "schema": "wechat-commands/v1",
+  "description": "鑰佹澘浠庡井淇″彂鎸囦护鐨勫叆鍙ｆ枃浠躲€俠ridge 鑴氭湰姣?0绉掕疆璇€?,
+  "howToUse": "鍦?commands 鏁扮粍閲屽姞涓€涓璞★紝status 璁句负 pending锛宼ype 鍙€?screenshot/exec/click/type/script",
+  "examples": [
+    {
+      "id": "cmd-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {},
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    },
+    {
+      "id": "cmd-002",
+      "type": "exec",
+      "status": "pending",
+      "params": {
+        "command": "Get-Process | Select-Object -First 5"
+      },
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    }
+  ],
+  "commands": [
+    {
+      "id": "test-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {}
+    }
+  ]
+}
+[2026-07-03T21:34:04.999724] Bridge started PID=4964
+[2026-07-03T21:34:05.031287] ERROR: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+[2026-07-03T21:34:10.032472] ERROR: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+[2026-07-03T21:34:15.035200] ERROR: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+[2026-07-03T21:34:20.037076] ERROR: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+[2026-07-03T21:34:25.038206] ERROR: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+[2026-07-03T21:34:30.040651] ERROR: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+[2026-07-03T21:34:35.041604] ERROR: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+[2026-07-03T21:34:40.044030] ERROR: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+[2026-07-03T21:34:45.045070] ERROR: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+[2026-07-03T21:34:50.047062] ERROR: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+[2026-07-03T21:34:55.049758] ERROR: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+[2026-07-03T21:35:00.051113] ERROR: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+[2026-07-03T21:35:05.051943] ERROR: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+[2026-07-03T21:35:10.834199] Bridge started PID=22620
+[2026-07-03T21:35:35.881437] Run cmd-213532 type=screenshot
+[2026-07-03T21:57:36.536384] Run cmd-215732 type=screenshot
+[2026-07-03T21:58:51.734834] Run cmd-215850 type=screenshot

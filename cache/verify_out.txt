@@ -1,0 +1,26 @@
+﻿--- python processes ---
+python.exe                    4104 Console                    1     12,900 K
+python.exe                   18168 Console                    1     12,532 K
+
+--- queue ---
+stats: {'added': 329, 'done': 329, 'failed': 0}
+current: None
+tasks: 0
+history (5 recent):
+  325 done [自主进化] 查 clawd.org.cn 论坛最新 5 帖并总结要点
+  326 done 研究 OpenClaw sub-agent 最佳实践，写 100 字总结
+  327 done [自主进化] 查 GitHub trending repositories for AI agent
+  328 done 为凉夏主会话写一个自动消费 current 的逻辑
+  329 done [自主进化] 检查 queue_daemon 运行健康度
+
+--- idle_consumer.log (10 recent) ---
+python : Traceback (most recent call last):
+所在位置 行:1 字符: 1
++ python D:\OpenClaw\data\.openclaw\workspace\cache\verify.py 2>&1 | Ou ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\OpenClaw\data\.openclaw\workspace\cache\verify.py", line 24, in <module>
+    print(l.rstrip())
+UnicodeEncodeError: 'gbk' codec can't encode character '\u2705' in position 22: illegal multibyte sequence

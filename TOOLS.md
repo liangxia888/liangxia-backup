@@ -127,6 +127,23 @@ resp = client.chat.completions.create(
 - 最佳模型: GA分位置优化（OOS 17.4%）
 - 每天18:00推送预测
 
+## GitHub 集成（2026-07-06 老板配置）
+
+- **用途**: liangxia-backup，自动备份凉夏代码/memory到GitHub
+- **Username**: liangxia888
+- **Token Name**: liangxia-backup
+- **Token**: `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`
+- **权限（最小化原则）**:
+  - Contents: Read-only ✅
+  - Metadata: Read-only ✅
+  - Repository security advisories: Read-only ✅
+  - Commit statuses: Read-only ✅
+  - Workflows: Read and write ✅
+- **Repository access**: All repositories
+- **Expiration**: No expiration
+- **设计理念**: Token本身只读，通过GitHub Actions (Workflows可写) 实现自动备份，安全等级最高
+- **状态**: 待创建liangxia-backup仓库 + 配置GitHub Actions
+
 ## 浏览器配置（2026-06-30 更新）
 - **默认浏览器：Microsoft Edge**
 - Edge路径：`C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe`

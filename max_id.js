@@ -1,0 +1,1 @@
+JSON.stringify({maxId: Math.max.apply(null, Array.from(document.querySelectorAll('a')).map(function(a){var m=a.href.match(/\/d\/(\d+)/); return m?parseInt(m[1]):0;}).filter(function(x){return x>0})), total: Array.from(document.querySelectorAll('a')).filter(function(a){return a.href.indexOf('/d/')>=0}).length})

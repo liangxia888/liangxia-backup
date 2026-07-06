@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "skills": {
+    "bibigpt-skill": {
+      "version": "1.0.0",
+      "installedAt": 1783009118973
+    },
+    "find-skills-skill": {
+      "version": "1.0.0",
+      "installedAt": 1783009128080
+    },
+    "memory-reme": {
+      "version": "1.0.0",
+      "installedAt": 1783009769433
+    },
+    "self-improving-session": {
+      "version": "1.0.3",
+      "installedAt": 1783009775127
+    },
+    "session-learner": {
+      "version": "1.0.0",
+      "installedAt": 1783009779589
+    },
+    "auto-coding-skill": {
+      "version": "3.7.17",
+      "installedAt": 1783010042838
+    },
+    "translate": {
+      "version": "1.0.0",
+      "installedAt": 1783010053036
+    },
+    "notion": {
+      "version": "1.0.0",
+      "installedAt": 1783010057583
+    },
+    "strategic-spiral-momentum": {
+      "version": "1.0.0",
+      "installedAt": 1783010526867
+    },
+    "docmate": {
+      "version": "1.0.1",
+      "installedAt": 1783010531076
+    },
+    "epub-translator": {
+      "version": "1.1.0",
+      "installedAt": 1783010536855
+    },
+    "epub-reader-optimizer": {
+      "version": "1.1.0",
+      "installedAt": 1783010799662
+    },
+    "project-cookbook-latex": {
+      "version": "1.1.0",
+      "installedAt": 1783010807335
+    },
+    "latex-to-nextra-site": {
+      "version": "1.1.0",
+      "installedAt": 1783010812044
+    },
+    "todo": {
+      "version": "3.0.1",
+      "installedAt": 1783010880712
+    },
+    "productivity": {
+      "version": "1.0.4",
+      "installedAt": 1783010886524
+    },
+    "mcp-skill": {
+      "version": "1.0.0",
+      "installedAt": 1783010937345
+    },
+    "mcp-client": {
+      "version": "1.0.3",
+      "installedAt": 1783010941781
+    },
+    "developer": {
+      "version": "1.0.0",
+      "installedAt": 1783012549031
+    },
+    "web": {
+      "version": "1.0.0",
+      "installedAt": 1783012745639
+    },
+    "ai-agent": {
+      "version": "1.0.0",
+      "installedAt": 1783012750221
+    },
+    "git": {
+      "version": "1.0.8",
+      "installedAt": 1783013688903
+    },
+    "prompt": {
+      "version": "1.0.0",
+      "installedAt": 1783013792468
+    },
+    "workflow": {
+      "version": "1.0.0",
+      "installedAt": 1783013798398
+    }
+  }
+}

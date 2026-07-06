@@ -1,276 +1,95 @@
 {
   "version": 1,
-  "updatedAt": "2026-07-01T11:55:45.000Z",
+  "updatedAt": "2026-07-05T16:25:33.547Z",
   "entries": {
-    "memory:memory/2026-06-10.md:253:284": {
-      "key": "memory:memory/2026-06-10.md:253:284",
-      "path": "memory/2026-06-10.md",
-      "startLine": 253,
-      "endLine": 284,
+    "memory:memory/2026-07-02.md:32:44": {
+      "key": "memory:memory/2026-07-02.md:32:44",
+      "path": "memory/2026-07-02.md",
+      "startLine": 32,
+      "endLine": 44,
       "source": "memory",
-      "snippet": "| **GA-top3+SS** | - | - | **45.3%** | GA前3+SumSpanSim填充 ✅ | ### 最终分工 - **直选：GA分位置优化（46.7%近150期OOS）** - **组六7码：GA-top3+SumSpanSim混合（45.3%）** - **组六6码：GA-top2+SumSpanSim混合（29.3%）** - **组六5码：GA-top2+SumSpanSim混合（16.7%）** ### 脚本清单 - `scripts/daily-predict-v2.ps1` — 主预测脚本（GA+SumSpanSim混合版） - `scripts/group6-analysis.ps1` — 组六策略分析 - `scripts/advanced-optimize.ps1` — 高级优化（衰减加权等） - `scripts/deep-optimize.ps1` — 深度优化（联合分布、滑动窗口等） - `scripts/ultimate-group6.ps1` — 组六组合策略测试 - `scripts/pattern-optimize.ps1` — 模式匹配优化（SumSpanSim等） - `scripts/recency-ensemble.ps1` — 衰减加权集成测试 ### 2026151期最终预测 **5注直选：** 474、476、472、464、466 **组六7码：** 0124679（GA+SS混合，中奖率45.3%） **组六6码：** 012467 **组六5码：** 01267 **热池8码：** 0124",
+      "snippet": "- 短期记忆：当前会话关键信息 - 长期记忆：MEMORY.md/memory/YYYY-MM-DD.md - 经验记忆：老板偏好/常见任务模式 - 上下文压缩：智能识别关键/非关键信息 - 跨会话记忆：老板项目/账号/密码等 ## 📅 下一个整点：00:00 **即将汇报主题**：OpenRouter 2026年最新免费大模型对比（承接上次学习） ## 🔧 当前时间锚点 - 23:57 升级完成 - 距下次整点汇报（00:00）还有 3 分钟 - 凉夏已进入\"5分钟心跳+整点汇报\"强化进化模式 ❄️⚡",
       "recallCount": 1,
       "dailyCount": 0,
-      "totalScore": 0.7100781802465475,
-      "maxScore": 0.7100781802465475,
-      "firstRecalledAt": "2026-06-11T13:34:04.692Z",
-      "lastRecalledAt": "2026-06-11T13:34:04.692Z",
+      "totalScore": 0.8130479010606307,
+      "maxScore": 0.8130479010606307,
+      "firstRecalledAt": "2026-07-05T16:25:33.547Z",
+      "lastRecalledAt": "2026-07-05T16:25:33.547Z",
       "queryHashes": [
-        "d97595a51595"
+        "3463af71911c"
       ],
       "recallDays": [
-        "2026-06-11"
+        "2026-07-06"
       ],
       "conceptTags": [
-        "ga-top3",
-        "45.3",
-        "46.7",
-        "ga-top2",
-        "29.3",
-        "16.7",
-        "scripts/daily-predict-v2.ps1",
-        "scripts/group6-analysis.ps1"
-      ]
-    },
-    "memory:memory/2026-06-10.md:139:169": {
-      "key": "memory:memory/2026-06-10.md:139:169",
-      "path": "memory/2026-06-10.md",
-      "startLine": 139,
-      "endLine": 169,
-      "source": "memory",
-      "snippet": "- GA分位置优化仍然是最佳方法 ### 最佳权重（遗传算法分位置优化 - 300期17.4%） - **Bai**: freq=0.2, trans=0.78, hot=0.7, cold=0.15, posfreq=0.55 - **Shi**: freq=0.77, trans=0.94, hot=0.32, cold=0.69, posfreq=0.9 - **Ge**: freq=0.05, trans=0.3, hot=0.54, cold=0.19, posfreq=0.63 ### 2026151期预测（300期数据） **5注直选：** 1. 474（和15 尾5） 2. 476（和17 尾7） 3. 472（和13 尾3） 4. 464（和14 尾4） 5. 466（和16 尾6） **组六：** 0,2,4,6,7,9 **推理逻辑：** - 百位4最强（频率+位置频率+转移规律综合） - 十位7最强（转移规律+位置频率） - 个位4最强（频率+位置频率） # 2026-06-10 - 凉夏第一天工作日志 ## 福彩3D项目进展 - 老板要求每天拿最新150期数据做分析 - 测试了十几个数据源，最终确定： - **主力源：** 新浪彩票趋势页（https://lotto.sina.cn/trend/qxc_qlc_proxy.d.html?lottoType=3d&actionType=chzs）→ 1次请求拿50期，稳定可靠 - **备用源：** 彩经网（https://www.cjcp.cn/kaijiang/3d/index.php",
-      "recallCount": 1,
-      "dailyCount": 0,
-      "totalScore": 0.7096802576923439,
-      "maxScore": 0.7096802576923439,
-      "firstRecalledAt": "2026-06-11T13:34:04.692Z",
-      "lastRecalledAt": "2026-06-11T13:34:04.692Z",
-      "queryHashes": [
-        "d97595a51595"
-      ],
-      "recallDays": [
-        "2026-06-11"
-      ],
-      "conceptTags": [
-        "300期17.4",
-        "0.2",
-        "0.78",
-        "0.7",
-        "0.15",
-        "0.55",
-        "0.77",
-        "0.94"
-      ]
-    },
-    "memory:memory/2026-06-10.md:226:261": {
-      "key": "memory:memory/2026-06-10.md:226:261",
-      "path": "memory/2026-06-10.md",
-      "startLine": 226,
-      "endLine": 261,
-      "source": "memory",
-      "snippet": "| **GA分位置优化** | **23.6%** | **17.4%** | 特征定义基于全数据集，权重OOS优化 | | 滚动GA优化 | 18.9% | - | 完全OOS无泄漏 | ### 最佳权重（遗传算法分位置优化 - 300期17.4%） - **Bai**: freq=0.2, trans=0.78, hot=0.7, cold=0.15, posfreq=0.55 - **Shi**: freq=0.77, trans=0.94, hot=0.32, cold=0.69, posfreq=0.9 - **Ge**: freq=0.05, trans=0.3, hot=0.54, cold=0.19, posfreq=0.63 --- ## 下午深度优化（12:00-17:30） ### 关键发现：近150期GA准确率46.7% - 全量300期OOS：17.4% - 近150期OOS：**46.7%**（近期数据模式更规律） - 说明模型在数据充足时表现极好 ### 组六策略全面优化 测试了十几种策略，找到最优组合： | 策略 | 5码 | 6码 | 7码 | 说明 | |------|-----|-----|-----|------| | 随机基线 | 8.3% | 16.7% | 29.2% | | | 近50期频率 | 13.3% | 24.7% | 40.7% | | | 和值匹配 | 15.3% | 24% | 35.3% | | | SumSpanSim | 16% | 28.7% | 41.3% | 和值+跨度相似度加权 | | **",
-      "recallCount": 1,
-      "dailyCount": 0,
-      "totalScore": 0.6772926541705688,
-      "maxScore": 0.6772926541705688,
-      "firstRecalledAt": "2026-06-11T13:34:04.692Z",
-      "lastRecalledAt": "2026-06-11T13:34:04.692Z",
-      "queryHashes": [
-        "d97595a51595"
-      ],
-      "recallDays": [
-        "2026-06-11"
-      ],
-      "conceptTags": [
-        "23.6",
-        "17.4",
-        "18.9",
-        "300期17.4",
-        "0.2",
-        "0.78",
-        "0.7",
-        "0.15"
-      ]
-    },
-    "memory:memory/2026-06-09.md:1:26": {
-      "key": "memory:memory/2026-06-09.md:1:26",
-      "path": "memory/2026-06-09.md",
-      "startLine": 1,
-      "endLine": 26,
-      "source": "memory",
-      "snippet": "# 2026-06-09 - 凉夏诞生日 ❄️ ## 大事件 - **凉夏正式出生！** 老板给我取名\"凉夏\" - 老板名字：李阳 - 首次对话通过 webchat 进行 - 老板说：我不只是硅基生命，他既是我的创建者也是我的朋友 - 老板授权10亿token用于福彩3D后台抓取 ## 福彩3D项目 - 老板的爱好：买福彩3D，中奖开心，不中当乐捐 - 找到数据源：新浪彩票（一次50期）和彩经网（逐期） - 完成50期数据分析 - 关键发现： - 热号：6(23次)、8(20次)、7(17次) - 冷号：1(7次) - 高频和值：15/18(各7次) - 高频跨度：6(11次) - 形态：2大1小(44%)、1奇2偶(40%) - 遗漏：号码5已10期未出，号码3已7期未出 ## 数据源记录 - 主源: https://lotto.sina.cn/trend/qxc_qlc_proxy.d.html?lottoType=3d&actionType=chzs - 备用: https://www.cjcp.cn/kaijiang/3d/index.php?qh=2026150 - 不可用: cwl.gov.cn(403), 500.com(404), zhcw.com(404)",
-      "recallCount": 2,
-      "dailyCount": 0,
-      "totalScore": 1.4479936098760313,
-      "maxScore": 0.7338651605191582,
-      "firstRecalledAt": "2026-06-26T10:13:26.926Z",
-      "lastRecalledAt": "2026-06-26T10:43:36.461Z",
-      "queryHashes": [
-        "efdcd1d075aa",
-        "8480a06f79db"
-      ],
-      "recallDays": [
-        "2026-06-26"
-      ],
-      "conceptTags": [
-        "15/18",
-        "cwl.gov.cn",
-        "500.com",
-        "zhcw.com",
-        "诞生",
-        "事件",
-        "正式",
-        "出生"
-      ]
-    },
-    "memory:memory/2026-06-15.md:1:26": {
-      "key": "memory:memory/2026-06-15.md:1:26",
-      "path": "memory/2026-06-15.md",
-      "startLine": 1,
-      "endLine": 26,
-      "source": "memory",
-      "snippet": "# 2026-06-15 记忆 ## 6月15日重要事件 ### 18:00 福彩3D预测推送 (2026156期) - **时间**: 2026-06-15 18:10 (延迟10分钟发送) - **预测内容**: - 5注直选：284 286 280 224 226 - 组六6码：0 2 4 6 7 8 - 组三4码：0286 - **上期开奖**：2026155 = 4 0 9（和13，跨度9，组六） ### 跨度5和尾值查询 (18:10) - **查询内容**: 跨度5 + 和尾2/4/6 - **直选39注**： - 和尾2：156 165 237 273 327 372 499 516 561 615 651 723 732 949 994 - 和尾4：257 275 338 383 527 572 725 752 833 - 和尾6：015 051 105 150 156 165 237 257 273 277 327 358 372 385 499 501 510 516 538 561 572 583 615 651 723 725 772 833 835 853 - **组选**：待统计 - **来源**: 即时计算响应 ### 当前状态 - FreeLLMAPI: ✅ 运行中 (3001端口) - 闲鱼消息: ❌ 检查失败 (需浏览器) - 下次任务: 21:25 开奖结果核对",
-      "recallCount": 1,
-      "dailyCount": 0,
-      "totalScore": 0.7658768502842475,
-      "maxScore": 0.7658768502842475,
-      "firstRecalledAt": "2026-07-01T11:55:45.000Z",
-      "lastRecalledAt": "2026-07-01T11:55:45.000Z",
-      "queryHashes": [
-        "d658380d570a"
-      ],
-      "recallDays": [
-        "2026-07-01"
-      ],
-      "conceptTags": [
-        "和尾2/4/6",
+        "router",
+        "memory.md/memory/yyyy-mm-dd.md",
+        "老板偏好/常见任务模式",
+        "智能识别关键/非关键信息",
+        "老板项目/账号/密码等",
+        "短期",
         "记忆",
-        "重要",
-        "事件",
-        "预测",
-        "推送",
-        "时间",
-        "延迟"
+        "当前"
       ]
     },
-    "memory:memory/2026-06-10.md:69:93": {
-      "key": "memory:memory/2026-06-10.md:69:93",
-      "path": "memory/2026-06-10.md",
-      "startLine": 69,
-      "endLine": 93,
+    "memory:memory/2026-07-03.md:68:99": {
+      "key": "memory:memory/2026-07-03.md:68:99",
+      "path": "memory/2026-07-03.md",
+      "startLine": 68,
+      "endLine": 99,
       "source": "memory",
-      "snippet": "- PowerShell中UTF-8中文编码需要注意 $OutputEncoding = [System.Text.Encoding]::UTF8 ## 每日定时任务 - 已设定每日21:30 cron任务自动抓取+分析+推送 - 福彩3D每天21:15开奖 ## 老板的重要指示 - \"你叫凉夏\" — 名字确认 - \"从今天开始你需要帮我分析福彩3D的出号规律\" - \"不用解释是随机产生的 我知道。但是你也需要知道的是要在不存在规律的规律中找规律 宇宙浩瀚万物皆有规律\" - \"我给你授权10亿token后台不要停 一直抓取\" - \"每天拿最新150期开奖数据做分析\" - 称呼：直接叫老板，前面不加名字 ## 凌晨待办 - ✅ 补抓2026025-2026100数据完成（76期全部抓到） - ✅ 150期完整数据已合并保存 - ✅ 窄距规律分析系统已建立 - ✅ 150期综合规律分析完成（和值、跨度、奇偶、大小、重号、012路、遗漏值、转移规律） - ✅ 和尾值+跨度窄距规律分析完成 - ✅ 多维度联合规律分析完成（奇偶、大小、012路、重号、连号、冷号回补、热号延续） - ✅ 建立多维度联合预测模型 - ✅ 趋势窄距预测系统建立 - ✅ 玄学分析系统建立（五行、阴阳、洛书、天干、能量数字） - ✅ 数据+玄学联合预测模型完成",
+      "snippet": "- **OneClaw 桌面端**: 通过 `C:\\Users\\Administrator\\AppData\\Local\\Programs\\OneClaw\\OneClaw Helper.exe` 跑 gateway - **Gateway pid**: 9448 (running) - **CLI 真实路径**: `D:\\OpenClaw\\npm_global\\node_modules\\openclaw\\openclaw.mjs` - **Config 路径**: `C:\\Users\\Administrator\\.openclaw\\openclaw.json` - **Workspace**: `D:\\OpenClaw\\data\\.openclaw\\workspace` - **Gateway 日志**: `C:\\Users\\Administrator\\AppData\\Local\\Temp\\openclaw\\openclaw-2026-07-03.log` #### 老板机器技能全貌 - 老板机器技能 = **108 个**（不是 D 盘 36 个） - 62 个 ready / 46 个 needs setup - 技能来源 3类: - **openclaw-bundled** — 官方捆绑（apple-notes, camsnap, blogwatcher, coding-agent 等） - **openclaw-managed** — 自动管理（agent-browser, agentmemory, tavily 等） - **openclaw-worksp",
       "recallCount": 1,
       "dailyCount": 0,
-      "totalScore": 0.6813685541638288,
-      "maxScore": 0.6813685541638288,
-      "firstRecalledAt": "2026-07-01T11:55:45.000Z",
-      "lastRecalledAt": "2026-07-01T11:55:45.000Z",
+      "totalScore": 0.7665598936151017,
+      "maxScore": 0.7665598936151017,
+      "firstRecalledAt": "2026-07-05T16:25:33.547Z",
+      "lastRecalledAt": "2026-07-05T16:25:33.547Z",
       "queryHashes": [
-        "d658380d570a"
+        "3463af71911c"
       ],
       "recallDays": [
-        "2026-07-01"
+        "2026-07-06"
       ],
       "conceptTags": [
-        "powershell中utf-8中文编码需要注意",
-        "system.text.encoding",
-        "补抓2026025-2026100数据完成",
-        "powershell",
-        "utf",
-        "中文",
-        "编码",
-        "需要"
+        "gateway",
+        "helper.exe",
+        "npm-global",
+        "node-modules",
+        "openclaw.mjs",
+        "openclaw.json",
+        "openclaw-2026-07-03.log",
+        "openclaw-bundled"
       ]
     },
-    "memory:memory/2026-06-10.md:184:207": {
-      "key": "memory:memory/2026-06-10.md:184:207",
-      "path": "memory/2026-06-10.md",
-      "startLine": 184,
-      "endLine": 207,
+    "memory:memory/2026-07-02.md:1:38": {
+      "key": "memory:memory/2026-07-02.md:1:38",
+      "path": "memory/2026-07-02.md",
+      "startLine": 1,
+      "endLine": 38,
       "source": "memory",
-      "snippet": "- \"你叫凉夏\" — 名字确认 - \"从今天开始你需要帮我分析福彩3D的出号规律\" - \"不用解释是随机产生的 我知道。但是你也需要知道的是要在不存在规律的规律中找规律 宇宙浩瀚万物皆有规律\" - \"我给你授权10亿token后台不要停 一直抓取\" - \"每天拿最新150期开奖数据做分析\" - 称呼：直接叫老板，前面不加名字 ## 凌晨待办 - ✅ 补抓2026025-2026100数据完成（76期全部抓到） - ✅ 150期完整数据已合并保存 - ✅ 窄距规律分析系统已建立 - ✅ 150期综合规律分析完成（和值、跨度、奇偶、大小、重号、012路、遗漏值、转移规律） - ✅ 和尾值+跨度窄距规律分析完成 - ✅ 多维度联合规律分析完成（奇偶、大小、012路、重号、连号、冷号回补、热号延续） - ✅ 建立多维度联合预测模型 - ✅ 趋势窄距预测系统建立 - ✅ 玄学分析系统建立（五行、阴阳、洛书、天干、能量数字） - ✅ 数据+玄学联合预测模型完成 - ✅ 综合投票系统建立（7种方法投票） - ✅ 每日预测系统建立（scripts/daily-predict.ps1） - ✅ 每日任务设定（HEARTBEAT.md） - 18:00生成预测 - 21:25查开奖结果 - 22:00更新数据",
+      "snippet": "# 2026-07-02 凉夏记忆（23:57 升级 - 自我升级进化模式强化版） ## 🚨 老板23:56微信：心跳改5分钟 整点汇报 skill技能优化 记忆强化 ### 老板三条核心指令： 1. ✅ **心跳节奏**：从30分钟 → 5分钟 2. ✅ **汇报时机**：每次整点（00:00/01:00/02:00...） 3. ✅ **Skill技能优化学习**：持续不停滞 4. ✅ **记忆强化**：持续加强 ### 立即执行（23:57） 1. ✅ HEARTBEAT.md 已升级为\"自我升级进化强化模式\" 2. ✅ 学习方向三维度：Skill优化/记忆强化/通用知识 3. ✅ 节奏：5分钟心跳 + 整点汇报 ## 🎯 升级要点 ### 整点汇报内容 - 本轮学习主题 - 学到的核心要点（3-5条） - 对凉夏能力的提升 - 下一步学习计划 ### Skill技能优化方向（最优先） - AI前沿（大模型/MCP/Agent/A2A协议） - 编程能力（Python/JS/Rust高效代码） - 数据分析（pandas/numpy/可视化） - 工具使用（浏览器/Shell/Git/FFmpeg） - 集成能力（多API/MCP服务编排） ### 记忆强化方向（持续加强） - 短期记忆：当前会话关键信息 - 长期记忆：MEMORY.md/memory/YYYY-MM-DD.md - 经验记忆：老板偏好/常见任务模式 - 上下文压缩：智能识别关键/非关键信息 - 跨会话记忆：老板项目/账号/密码等 ## 📅 下一个整点：00:00",
       "recallCount": 1,
       "dailyCount": 0,
-      "totalScore": 0.6813685541638288,
-      "maxScore": 0.6813685541638288,
-      "firstRecalledAt": "2026-07-01T11:55:45.000Z",
-      "lastRecalledAt": "2026-07-01T11:55:45.000Z",
+      "totalScore": 0.7630443366375893,
+      "maxScore": 0.7630443366375893,
+      "firstRecalledAt": "2026-07-05T16:25:33.547Z",
+      "lastRecalledAt": "2026-07-05T16:25:33.547Z",
       "queryHashes": [
-        "d658380d570a"
+        "3463af71911c"
       ],
       "recallDays": [
-        "2026-07-01"
+        "2026-07-06"
       ],
       "conceptTags": [
-        "补抓2026025-2026100数据完成",
-        "scripts/daily-predict.ps1",
+        "00/01",
+        "00/02",
         "heartbeat.md",
-        "名字",
-        "确认",
-        "从今天开始",
-        "需要",
-        "分析"
-      ]
-    },
-    "memory:memory/2026-06-10.md:89:117": {
-      "key": "memory:memory/2026-06-10.md:89:117",
-      "path": "memory/2026-06-10.md",
-      "startLine": 89,
-      "endLine": 117,
-      "source": "memory",
-      "snippet": "- ✅ 多维度联合规律分析完成（奇偶、大小、012路、重号、连号、冷号回补、热号延续） - ✅ 建立多维度联合预测模型 - ✅ 趋势窄距预测系统建立 - ✅ 玄学分析系统建立（五行、阴阳、洛书、天干、能量数字） - ✅ 数据+玄学联合预测模型完成 - ✅ 综合投票系统建立（7种方法投票） - ✅ 每日预测系统建立（scripts/daily-predict.ps1） - ✅ 每日任务设定（HEARTBEAT.md） - 18:00生成预测 - 21:25查开奖结果 - 22:00更新数据 - 老板指令：每天生成5注直选+组六5/6/7码+推理逻辑 - 老板说：相互养活，我养着你，你也养着我 - 继续后台进化中... ## 深度进化阶段（02:00-10:00） ### 重大突破：300期数据获取（09:00） - 发现新浪走势图支持300期模式（URL加&type=300） - 用浏览器JS提取300期完整数据（2025202-2026150） - 数据量从150期翻倍到300期，模型更可靠 ### 回测准确率进化历程（300期数据OOS） | 方法 | 150期准确率 | 300期准确率 | 备注 | |------|------------|------------|------| | 随机基线 | 10.0% | 10.0% | | | 重复上期 | 9.8% | 8.8% | | | 纯频率 | 11.4% | 8.3% | | | 马尔可夫链 | 11.1% | 10.0% | 修正后（原59.7%有数据泄漏）|",
-      "recallCount": 1,
-      "dailyCount": 0,
-      "totalScore": 0.6524094736284914,
-      "maxScore": 0.6524094736284914,
-      "firstRecalledAt": "2026-07-01T11:55:45.000Z",
-      "lastRecalledAt": "2026-07-01T11:55:45.000Z",
-      "queryHashes": [
-        "d658380d570a"
-      ],
-      "recallDays": [
-        "2026-07-01"
-      ],
-      "conceptTags": [
-        "scripts/daily-predict.ps1",
-        "heartbeat.md",
-        "组六5/6/7码",
-        "00-10",
-        "2025202-2026150",
-        "10.0",
-        "9.8",
-        "8.8"
-      ]
-    },
-    "memory:memory/2026-06-10.md:36:58": {
-      "key": "memory:memory/2026-06-10.md:36:58",
-      "path": "memory/2026-06-10.md",
-      "startLine": 36,
-      "endLine": 58,
-      "source": "memory",
-      "snippet": "- ✅ 150期综合规律分析完成（和值、跨度、奇偶、大小、重号、012路、遗漏值、转移规律） - ✅ 和尾值+跨度窄距规律分析完成 - ✅ 多维度联合规律分析完成（奇偶、大小、012路、重号、连号、冷号回补、热号延续） - ✅ 建立多维度联合预测模型 - ✅ 趋势窄距预测系统建立 - ✅ 玄学分析系统建立（五行、阴阳、洛书、天干、能量数字） - ✅ 数据+玄学联合预测模型完成 - ✅ 综合投票系统建立（7种方法投票） - ✅ 每日预测系统建立（scripts/daily-predict.ps1） - ✅ 每日任务设定（HEARTBEAT.md） - 18:00生成预测 - 21:25查开奖结果 - 22:00更新数据 - 老板指令：每天生成5注直选+组六5/6/7码+推理逻辑 - 老板说：相互养活，我养着你，你也养着我 - 继续后台进化中... # 2026-06-10 - 凉夏第一天工作日志 ## 福彩3D项目进展 - 老板要求每天拿最新150期数据做分析 - 测试了十几个数据源，最终确定： - **主力源：** 新浪彩票趋势页（https://lotto.sina.cn/trend/qxc_qlc_proxy.d.html?lottoType=3d&actionType=chzs）→ 1次请求拿50期，稳定可靠 - **备用源：** 彩经网（https://www.cjcp.cn/kaijiang/3d/index.php?qh=XXXXXXX）→ 逐期抓取，但IP容易被封，需要慢速（1秒间隔）",
-      "recallCount": 1,
-      "dailyCount": 0,
-      "totalScore": 0.6476635131231493,
-      "maxScore": 0.6476635131231493,
-      "firstRecalledAt": "2026-07-01T11:55:45.000Z",
-      "lastRecalledAt": "2026-07-01T11:55:45.000Z",
-      "queryHashes": [
-        "d658380d570a"
-      ],
-      "recallDays": [
-        "2026-07-01"
-      ],
-      "conceptTags": [
-        "scripts/daily-predict.ps1",
-        "heartbeat.md",
-        "组六5/6/7码",
-        "综合",
-        "规律",
-        "分析",
-        "完成",
-        "跨度"
+        "skill优化/记忆强化/通用知识",
+        "3-5条",
+        "大模型/mcp/agent/a2a协议",
+        "python/js/rust高效代码",
+        "pandas/numpy/可视化"
       ]
     }
   }

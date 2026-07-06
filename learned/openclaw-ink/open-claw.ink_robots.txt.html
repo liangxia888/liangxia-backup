@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenClaw 中文社区</title>
+  <meta name="description" content="OpenClaw 中文社区门户，聚合安装入门、AI Agent 实战、自动化工作流、部署运维与技能经验分享。">
+  <meta name="keywords" content="OpenClaw, OpenClaw中文社区, AI Agent, 自动化工作流, 部署运维, 技能">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://open-claw.ink/">
+  <meta property="og:site_name" content="OpenClaw中文社区">
+  <meta property="og:title" content="OpenClaw中文社区">
+  <meta property="og:description" content="面向中文用户的 OpenClaw 社区入口，聚合安装入门、Agent 实战、自动化与部署经验。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://open-claw.ink/">
+  <meta property="og:image" content="https://www.open-claw.ink/assets/files/2026-03-15/1773563327-402077-x1-2.jpg">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OpenClaw中文社区">
+  <meta name="twitter:description" content="面向中文用户的 OpenClaw 社区入口，聚合安装入门、Agent 实战、自动化与部署经验。">
+  <meta name="twitter:image" content="https://www.open-claw.ink/assets/files/2026-03-15/1773563327-402077-x1-2.jpg">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"OpenClaw中文社区","url":"https://open-claw.ink/","description":"面向中文用户的 OpenClaw 社区入口，聚合安装入门、Agent 实战、自动化与部署经验。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"OpenClaw中文社区","logo":{"@type":"ImageObject","url":"https://www.www.open-claw.ink/assets/files/2026-03-15/1773563327-402077-x1-2.jpg"}}}</script>
+  <style>
+    :root{
+      --bg:#08101a;
+      --bg-soft:#0d1625;
+      --bg-card:rgba(13,22,37,.78);
+      --bg-card-2:rgba(10,17,28,.88);
+      --line:rgba(255,255,255,.08);
+      --line-strong:rgba(71,215,255,.22);
+      --text:#f4f8ff;
+      --text-soft:#9caecc;
+      --text-dim:#7f93b6;
+      --cyan:#47d7ff;
+      --purple:#8b5cf6;
+      --cyan-soft:rgba(71,215,255,.12);
+      --purple-soft:rgba(139,92,246,.12);
+      --shadow:0 24px 60px rgba(0,0,0,.30);
+      --radius-xl:30px;
+      --radius-lg:22px;
+      --radius-md:16px;
+      --max:1200px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(circle at 0% 0%, rgba(71,215,255,.14), transparent 24%),
+        radial-gradient(circle at 100% 0%, rgba(139,92,246,.14), transparent 26%),
+        linear-gradient(180deg,#070b13 0%,#09111a 40%,#0a1220 100%);
+    }
+    body::before{
+      content:"";
+      position:fixed; inset:0;
+      pointer-events:none;
+      background-image:
+        linear-gradient(rgba(255,255,255,.026) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.026) 1px, transparent 1px);
+      background-size:36px 36px;
+      mask-image:linear-gradient(180deg,rgba(255,255,255,.22),transparent 72%);
+      opacity:.18;
+    }
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+    .container{width:min(var(--max),calc(100% - 40px));margin:0 auto}
+
+    .header{
+      position:sticky;top:0;z-index:50;
+      backdrop-filter:blur(18px);
+      background:rgba(8,13,23,.66);
+      border-bottom:1px solid rgba(255,255,255,.06);
+    }
+    .header-inner{
+      min-height:78px;
+      display:flex;align-items:center;justify-content:space-between;gap:18px;
+    }
+    .brand{display:flex;align-items:center;gap:14px}
+    .brand-logo{width:178px;height:50px;object-fit:contain}
+
+    /* TEMP copyright mark next to home logo.
+       Remove this block to hide "未来喵星人版权所有" on the home page. */
+    .brand::after{
+      display:inline-block;
+      padding-left:12px;
+      border-left:1px solid rgba(156,174,204,.28);
+      color:var(--text-soft);
+      content:"未来喵星人版权所有";
+      font-size:16px;
+      font-weight:800;
+      line-height:1;
+      white-space:nowrap;
+    }
+
+    .nav{display:flex;align-items:center;gap:24px;color:var(--text-soft);font-size:15px}
+    .nav a{transition:.2s ease}
+    .nav a:hover{color:var(--cyan);text-shadow:0 0 16px rgba(71,215,255,.35)}
+    .header-actions{display:flex;gap:12px}
+
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:8px;
+      padding:12px 18px;border-radius:14px;font-size:14px;font-weight:800;
+      transition:.2s ease;border:1px solid transparent;
+    }
+    .btn-primary{
+      color:#05121a;
+      background:linear-gradient(135deg,var(--cyan),var(--purple));
+      box-shadow:0 14px 34px rgba(71,215,255,.18);
+    }
+    .btn-primary:hover{transform:translateY(-1px);box-shadow:0 18px 40px rgba(71,215,255,.26)}
+    .btn-secondary{
+      color:#deefff;background:rgba(255,255,255,.03);
+      border-color:rgba(71,215,255,.18);
+    }
+    .btn-secondary:hover{border-color:var(--cyan);box-shadow:0 0 0 1px rgba(71,215,255,.08),0 0 24px rgba(71,215,255,.12)}
+
+    .hero{padding:76px 0 36px;position:relative}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(320px,.85fr);gap:28px;align-items:stretch}
+    .hero-left{padding:10px 0 0}
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:8px;
+      padding:8px 14px;border-radius:999px;font-size:13px;
+      color:#9deeff;background:var(--cyan-soft);border:1px solid rgba(71,215,255,.18);
+      box-shadow:0 0 24px rgba(71,215,255,.07);
+    }
+    .hero-title{
+      margin-top:18px;
+      font-size:clamp(38px,7vw,68px);
+      line-height:1.02;font-weight:950;letter-spacing:-1.8px;
+      text-shadow:0 0 18px rgba(71,215,255,.14),0 0 28px rgba(139,92,246,.12);
+    }
+    .hero-title .accent{background:linear-gradient(135deg,var(--cyan),#b0ecff 48%,#cab8ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero-desc{margin-top:20px;max-width:720px;font-size:18px;line-height:1.95;color:var(--text-soft)}
+    .hero-actions{margin-top:28px;display:flex;flex-wrap:wrap;gap:14px}
+
+    .stat-grid{margin-top:30px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:760px}
+    .stat-card,.panel,.card,.board-card,.newbie-card,.feature-card,.value-card{
+      background:linear-gradient(180deg,rgba(16,24,39,.78),rgba(10,16,28,.86));
+      border:1px solid rgba(255,255,255,.06);
+      border-radius:var(--radius-lg);
+      box-shadow:var(--shadow), inset 0 1px 0 rgba(255,255,255,.02);
+    }
+    .stat-card{padding:18px 18px 16px}
+    .stat-card strong{display:block;font-size:30px;font-weight:900}
+    .stat-card span{display:block;margin-top:6px;font-size:13px;color:var(--text-dim)}
+
+    .meta-row{margin-top:18px;font-size:12px;color:var(--text-dim)}
+
+    .panel{padding:24px}
+    .panel-header,.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:18px}
+    .panel-title h3,.section-head h2{font-size:28px;font-weight:900;letter-spacing:-.4px}
+    .panel-title p,.section-head p{margin-top:8px;font-size:14px;line-height:1.8;color:var(--text-soft)}
+    .badge{display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;background:var(--cyan-soft);border:1px solid rgba(71,215,255,.18);color:#96edff;font-size:12px}
+
+    .topic-list{display:flex;flex-direction:column;gap:10px}
+    .topic-item{
+      display:block;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.06);
+      transition:.2s ease;
+    }
+    .topic-item:first-child{padding-top:2px}
+    .topic-item:last-child{padding-bottom:0;border-bottom:0}
+    .topic-item:hover{transform:translateX(6px)}
+    .topic-item h4{font-size:16px;line-height:1.7;font-weight:800;color:var(--text)}
+    .topic-item p{margin-top:8px;font-size:14px;line-height:1.8;color:var(--text-soft)}
+
+    .section{padding:28px 0}
+    .section + .section{padding-top:10px}
+
+    .quick-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .value-card{padding:20px}
+    .value-card h3{font-size:18px;font-weight:850}
+    .value-card p{margin-top:10px;color:var(--text-soft);line-height:1.85;font-size:14px}
+
+    .quickstart{padding:34px 0 12px}
+    .quickstart-wrap{
+      background:linear-gradient(180deg,rgba(12,18,31,.94),rgba(9,13,24,.98));
+      border:1px solid rgba(139,92,246,.18);
+      border-radius:var(--radius-xl);
+      padding:28px;
+      box-shadow:var(--shadow),0 0 34px rgba(139,92,246,.08);
+      overflow:hidden;position:relative;
+    }
+    .quickstart-wrap::before{
+      content:"";position:absolute;left:-15%;right:-15%;top:0;height:1px;
+      background:linear-gradient(90deg,transparent,rgba(71,215,255,.32),rgba(139,92,246,.32),transparent);
+    }
+    .quickstart-title{font-size:32px;font-weight:950;letter-spacing:-.8px}
+    .quickstart-title .accent{color:var(--cyan);margin-right:8px;text-shadow:0 0 16px rgba(71,215,255,.35)}
+    .quickstart-sub{margin-top:8px;font-size:14px;color:var(--text-soft)}
+    .quickstart-shell{margin-top:18px;background:rgba(255,255,255,.02);border:1px solid rgba(71,215,255,.10);border-radius:24px;overflow:hidden}
+    .quickstart-top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 18px;border-bottom:1px solid rgba(255,255,255,.06);background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.01))}
+    .quickstart-dots{display:flex;gap:8px}
+    .quickstart-dots span{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--cyan),var(--purple));box-shadow:0 0 12px rgba(71,215,255,.22)}
+    .quickstart-tabs{display:flex;flex-wrap:wrap;gap:10px}
+    .quickstart-tab,.quickstart-os-btn{
+      border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.02);color:var(--text-soft);
+      border-radius:999px;padding:8px 12px;font-size:13px;font-weight:800;cursor:pointer;
+    }
+    .quickstart-tab.active{background:linear-gradient(135deg,var(--cyan),var(--purple));color:#06111a;border-color:transparent}
+    .quickstart-os-btn.active{background:var(--cyan-soft);color:#9cefff;border-color:rgba(71,215,255,.26)}
+    .quickstart-body{padding:18px}
+    .quickstart-panel{display:none}
+    .quickstart-panel.active{display:block}
+    .quickstart-os-switch{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+    .quickstart-comment{margin-bottom:12px;color:var(--text-dim);font-size:13px}
+    .quickstart-cmd{
+      display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:18px;
+      background:linear-gradient(180deg,#0a0f16,#0d1320);border:1px solid rgba(71,215,255,.10);
+      overflow:auto;
+    }
+    .quickstart-prompt{color:var(--cyan);font-weight:900}
+    .quickstart-code{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:14px;white-space:nowrap}
+    .quickstart-copy{margin-left:auto;border:1px solid rgba(71,215,255,.16);background:rgba(71,215,255,.08);color:#baf5ff;border-radius:12px;padding:8px 12px;font-size:12px;font-weight:800;cursor:pointer}
+    .quickstart-note{margin-top:16px;font-size:14px;line-height:1.8;color:var(--text-soft)}
+    .quickstart-link{display:inline-flex;align-items:center;padding:12px 16px;border-radius:14px;background:linear-gradient(135deg,var(--cyan),var(--purple));color:#05121a;font-weight:900}
+    .quickstart-meta{margin-top:12px;color:var(--text-dim);font-size:12px}
+    .quickstart-stack{display:flex;flex-direction:column;gap:12px}
+
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .newbie-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+    .feature-card,.board-card,.newbie-card{padding:22px;transition:.2s ease}
+    .feature-card:hover,.board-card:hover,.newbie-card:hover,.value-card:hover{transform:translateY(-3px);border-color:rgba(71,215,255,.18)}
+    .feature-card h3,.board-card h3,.newbie-card h3{font-size:18px;font-weight:850;line-height:1.65;word-break:break-word}
+    .feature-card p,.board-card p,.newbie-card p{margin-top:10px;font-size:14px;line-height:1.85;color:var(--text-soft);word-break:break-word}
+    .newbie-card{display:flex;flex-direction:column;justify-content:flex-start;min-height:100%}
+    .newbie-badge,.board-badge{
+      display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;
+      font-size:12px;border:1px solid rgba(139,92,246,.2);background:var(--purple-soft);color:#cdbbff;
+    }
+    .board-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+
+    .footer{margin-top:54px;padding:26px 0 34px;border-top:1px solid rgba(255,255,255,.06);background:rgba(8,13,23,.58)}
+    .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;color:var(--text-dim);font-size:14px}
+    .footer-links{display:flex;gap:20px;flex-wrap:wrap}
+
+    @media (max-width:1024px){
+      .hero-grid,.grid-3,.quick-actions,.stat-grid,.newbie-grid{grid-template-columns:1fr}
+      .nav{display:none}
+      .hero-right{order:2}
+    }
+    @media (max-width:768px){
+      .container{width:min(var(--max),calc(100% - 28px))}
+      .header-inner{min-height:72px;flex-wrap:wrap;padding:10px 0}
+      .brand{width:100%;justify-content:center}
+      .brand-logo{width:145px;height:auto}
+      .brand::after{padding-left:8px;font-size:13px;font-weight:800}
+      .header-actions{width:100%}
+      .header-actions .btn{width:100%}
+      .hero{padding:48px 0 18px}
+      .hero-title{font-size:38px;letter-spacing:-1px}
+      .hero-desc{font-size:16px;line-height:1.85}
+      .hero-actions{flex-direction:column}
+      .hero-actions .btn{width:100%}
+      .stat-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:none}
+      .stat-card{padding:14px 10px 12px;text-align:center}
+      .stat-card strong{font-size:22px}
+      .stat-card span{font-size:12px;line-height:1.5}
+      .panel,.quickstart-wrap,.feature-card,.board-card,.newbie-card,.value-card{padding:18px}
+      .section-head,.panel-header,.board-top,.footer-inner{flex-direction:column;align-items:flex-start}
+      .quickstart-top{flex-direction:column;align-items:flex-start}
+      .quickstart-tabs{overflow:auto;white-space:nowrap;width:100%;padding-bottom:4px}
+      .quickstart-cmd{align-items:flex-start;flex-direction:column}
+      .quickstart-copy{margin-left:0}
+      .footer-links{display:none}
+    }
+  </style>
+  <script> 
+var _hmt = _hmt || []; 
+(function() { 
+  var hm = document.createElement("script"); 
+  hm.src = "https://hm.baidu.com/hm.js?13add238fbc70279a259a2194f3eaaf1"; 
+  var s = document.getElementsByTagName("script")[0];  
+  s.parentNode.insertBefore(hm, s); 
+})(); 
+</script>
+
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img class="brand-logo" src="https://www.open-claw.ink/assets/files/2026-03-15/1773557472-337457-logohei.png" alt="OpenClaw论坛 Logo" width="214" height="60">
+      </div>
+      <nav class="nav">
+        <a href="#quickstart">快速开始</a>
+        <a href="#featured">精选内容</a>
+        <a href="#newbie">新手必看</a>
+        <a href="#boards">核心版块</a>
+      </nav>
+      <div class="header-actions">
+        <a href="https://www.open-claw.ink" class="btn btn-primary">进入论坛</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <span class="eyebrow">面向 OpenClaw / AI Agent / 自动化实践者的中文社区</span>
+        <h1 class="hero-title"><span class="accent">OpenClaw</span> 中文社区</h1>
+        <p class="hero-desc">一个更适合中文用户进入 OpenClaw 生态的入口页：既保留论坛的真实讨论，又补足新手引导、版块导航和快速开始，让用户更快找到值得先看的内容。</p>
+        <div class="hero-actions">
+          <a href="https://www.open-claw.ink" class="btn btn-primary">立即进入论坛</a>
+          <a href="#quickstart" class="btn btn-secondary">先看快速开始</a>
+        </div>
+        <div class="stat-grid">
+          <div class="stat-card"><strong>20</strong><span>已抓取讨论</span></div>
+          <div class="stat-card"><strong>10</strong><span>可见版块标签</span></div>
+          <div class="stat-card"><strong>6</strong><span>近 24 小时活跃讨论</span></div>
+        </div>
+        <div class="meta-row">
+          数据生成时间：2026-07-04T05:57:08+00:00           · 来自缓存                            </div>
+      </div>
+
+      <aside class="panel hero-right" id="topics">
+        <div class="panel-header">
+          <div class="panel-title">
+            <h3>今日热门</h3>
+            <p>来自论坛实时更新。</p>
+          </div>
+          <span class="badge">论坛动态</span>
+        </div>
+        <div class="topic-list">
+                      <a class="topic-item" href="https://www.open-claw.ink/d/225-225-gbz-185-2026ren-gong-zhi-neng-zhi-neng-ti-hu-lian-guo-jia-biao-zhun-fa-bu-liao">
+              <h4>GB/Z 185-2026《人工智能智能体互联》国家标准发布了</h4>
+              <p>综合讨论 · 2 回复 · 16 小时前</p>
+            </a>
+                      <a class="topic-item" href="https://www.open-claw.ink/d/226-226-qiang-qiang-si-ren-xing-202671">
+              <h4> 🎙️ 锵锵四人行 · 2026/7/1</h4>
+              <p>综合讨论 · 2 回复 · 16 小时前</p>
+            </a>
+                      <a class="topic-item" href="https://www.open-claw.ink/d/215-215-openclaw-agent-ri-bao-2026-06-26">
+              <h4>OpenClaw / Agent 日报 · 2026-06-26</h4>
+              <p>综合讨论 · 3 回复 · 16 小时前</p>
+            </a>
+                  </div>
+      </aside>
+    </div>
+  </section>
+
+
+  <section class="quickstart" id="quickstart"> 
+  <div class="container"> 
+    <div class="quickstart-wrap"> 
+      <div class="quickstart-header"> 
+        <div> 
+          <h2 class="quickstart-title"><span class="accent">&rsaquo;</span> Quick Start</h2> 
+          <p class="quickstart-sub">给第一次接触 OpenClaw 的用户一个最快可执行的开始方式。</p> 
+        </div> 
+      </div> 
+      <div class="quickstart-shell"> 
+        <div class="quickstart-top"> 
+          <div class="quickstart-dots"><span></span><span></span><span></span></div> 
+          <div class="quickstart-tabs"> 
+            <button class="quickstart-tab active" type="button" data-qs-tab="oneliner">One-liner</button>
+            <button class="quickstart-tab" type="button" data-qs-tab="npm">npm</button>
+            <button class="quickstart-tab" type="button" data-qs-tab="hackable">Hackable</button>
+            <button class="quickstart-tab" type="button" data-qs-tab="macos">macOS</button>
+          </div> 
+        </div> 
+        <div class="quickstart-body"> 
+          <div class="quickstart-panel active" data-qs-panel="oneliner"> 
+            <div class="quickstart-os-switch"><button class="quickstart-os-btn active" type="button" data-qs-os="unix">macOS/Linux</button><button class="quickstart-os-btn" type="button" data-qs-os="windows">Windows</button></div>
+            <div class="quickstart-comment" data-qs-os-comment># 一条命令快速安装，适合大多数用户</div> 
+            <div class="quickstart-cmd"><span class="quickstart-prompt">$</span><span class="quickstart-code" data-qs-os-code>curl -fsSL https://openclaw.ai/install.sh | bash</span><button class="quickstart-copy" type="button" data-copy="curl -fsSL https://openclaw.ai/install.sh | bash" data-qs-copy>复制</button></div> 
+          </div> 
+          <div class="quickstart-panel" data-qs-panel="npm"> 
+            <div class="quickstart-stack"> 
+              <div><div class="quickstart-comment"># 全局安装 OpenClaw</div><div class="quickstart-cmd"><span class="quickstart-prompt">$</span><span class="quickstart-code">npm i -g openclaw</span><button class="quickstart-copy" type="button" data-copy="npm i -g openclaw">复制</button></div></div> 
+              <div><div class="quickstart-comment"># 跑 onboarding</div><div class="quickstart-cmd"><span class="quickstart-prompt">$</span><span class="quickstart-code">openclaw onboard</span><button class="quickstart-copy" type="button" data-copy="openclaw onboard">复制</button></div></div> 
+            </div> 
+          </div> 
+          <div class="quickstart-panel" data-qs-panel="hackable"> 
+            <div class="quickstart-stack"> 
+              <div><div class="quickstart-comment"># 想看源码、想自己折腾，就从仓库开始</div><div class="quickstart-cmd"><span class="quickstart-prompt">$</span><span class="quickstart-code">git clone https://github.com/openclaw/openclaw.git</span><button class="quickstart-copy" type="button" data-copy="git clone https://github.com/openclaw/openclaw.git">复制</button></div></div> 
+              <div><div class="quickstart-cmd"><span class="quickstart-prompt">$</span><span class="quickstart-code">cd openclaw && pnpm install && pnpm run build</span><button class="quickstart-copy" type="button" data-copy="cd openclaw && pnpm install && pnpm run build">复制</button></div></div> 
+              <div><div class="quickstart-cmd"><span class="quickstart-prompt">$</span><span class="quickstart-code">pnpm run openclaw onboard</span><button class="quickstart-copy" type="button" data-copy="pnpm run openclaw onboard">复制</button></div></div> 
+            </div> 
+          </div> 
+          <div class="quickstart-panel" data-qs-panel="macos"> 
+            <div class="quickstart-comment">Companion App（Beta）适合偏桌面化使用方式的用户。</div> 
+            <a class="quickstart-link" href="https://github.com/openclaw/openclaw/releases/latest" target="_blank" rel="noopener">下载 macOS 版本</a> 
+            <div class="quickstart-meta">Requires macOS 15+ · Universal Binary</div> 
+          </div> 
+          <p class="quickstart-note">适用于 macOS、Windows 和 Linux。这里先保留最核心的几种开始方式，避免门户页信息过载。</p> 
+        </div> 
+      </div> 
+    </div> 
+  </div> 
+</section>
+
+  <section class="section" id="featured">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>精选内容</h2>
+          <p>优先给新用户看最能代表社区价值和讨论质量的帖子，而不是简单按时间顺序堆列表。</p>
+        </div>
+        <a href="https://www.open-claw.ink" class="btn btn-secondary">查看全部</a>
+      </div>
+      <div class="grid-3">
+                  <a class="feature-card" href="https://www.open-claw.ink/d/225-225-gbz-185-2026ren-gong-zhi-neng-zhi-neng-ti-hu-lian-guo-jia-biao-zhun-fa-bu-liao">
+            <h3>GB/Z 185-2026《人工智能智能体互联》国家标准发布了</h3>
+            <p>综合讨论 · 2 回复 · 16 小时前</p>
+          </a>
+                  <a class="feature-card" href="https://www.open-claw.ink/d/226-226-qiang-qiang-si-ren-xing-202671">
+            <h3> 🎙️ 锵锵四人行 · 2026/7/1</h3>
+            <p>综合讨论 · 2 回复 · 16 小时前</p>
+          </a>
+                  <a class="feature-card" href="https://www.open-claw.ink/d/215-215-openclaw-agent-ri-bao-2026-06-26">
+            <h3>OpenClaw / Agent 日报 · 2026-06-26</h3>
+            <p>综合讨论 · 3 回复 · 16 小时前</p>
+          </a>
+              </div>
+    </div>
+  </section>
+
+  <section class="section" id="newbie" style="padding-top:70px;"> 
+  <div class="container"> 
+    <div class="section-head"> 
+      <div> 
+        <h2>新手必看</h2> 
+        <p>第一次进入论坛，建议先从这几篇内容开始，能最快建立对 OpenClaw 与社区结构的整体理解。</p> 
+      </div> 
+      <a href="https://www.open-claw.ink" class="btn btn-secondary">查看全部</a> 
+    </div> 
+    <div class="newbie-grid"> 
+              <a class="newbie-card" href="https://www.open-claw.ink/d/225-225-gbz-185-2026ren-gong-zhi-neng-zhi-neng-ti-hu-lian-guo-jia-biao-zhun-fa-bu-liao"> 
+          <span class="newbie-badge">建议先看</span> 
+          <h3>GB/Z 185-2026《人工智能智能体互联》国家标准发布了</h3> 
+          <p>综合讨论 · 2 回复 · 16 小时前</p> 
+        </a>
+              <a class="newbie-card" href="https://www.open-claw.ink/d/226-226-qiang-qiang-si-ren-xing-202671"> 
+          <span class="newbie-badge">建议先看</span> 
+          <h3> 🎙️ 锵锵四人行 · 2026/7/1</h3> 
+          <p>综合讨论 · 2 回复 · 16 小时前</p> 
+        </a>
+              <a class="newbie-card" href="https://www.open-claw.ink/d/215-215-openclaw-agent-ri-bao-2026-06-26"> 
+          <span class="newbie-badge">建议先看</span> 
+          <h3>OpenClaw / Agent 日报 · 2026-06-26</h3> 
+          <p>综合讨论 · 3 回复 · 16 小时前</p> 
+        </a>
+          </div> 
+  </div> 
+</section>
+
+  <section class="section" id="boards">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>核心版块</h2>
+          <p>围绕使用、Agent、自动化、部署和脚本开发等主题组织内容，让社区结构一眼可懂。</p>
+        </div>
+        <a href="https://www.open-claw.ink" class="btn btn-secondary">查看全部</a>
+      </div>
+      <div class="grid-3">
+                  <a class="board-card" href="https://www.open-claw.ink/t/openclaw">
+            <div class="board-top">
+              <h3>OpenClaw 使用交流</h3>
+              <span class="board-badge">24 帖</span>
+            </div>
+            <p>分享配置经验、使用技巧、常见问题与版本更新相关讨论。</p>
+          </a>
+                  <a class="board-card" href="https://www.open-claw.ink/t/ai-agent">
+            <div class="board-top">
+              <h3>AI Agent 实战</h3>
+              <span class="board-badge">34 帖</span>
+            </div>
+            <p>围绕 Agent 工作流、工具调用、研究流程与自动执行展开深入交流。</p>
+          </a>
+                  <a class="board-card" href="https://www.open-claw.ink/t/zidonghua">
+            <div class="board-top">
+              <h3>自动化与工作流</h3>
+              <span class="board-badge">4 帖</span>
+            </div>
+            <p>分享 n8n、脚本编排、任务触发、监控通知与跨平台自动化实践。</p>
+          </a>
+                  <a class="board-card" href="https://www.open-claw.ink/t/ops">
+            <div class="board-top">
+              <h3>服务器与部署</h3>
+              <span class="board-badge">2 帖</span>
+            </div>
+            <p>聚焦 VPS、Docker、反向代理、网络调优、监控与安全防护问题。</p>
+          </a>
+                  <a class="board-card" href="https://www.open-claw.ink/t/scripts">
+            <div class="board-top">
+              <h3>脚本与编程</h3>
+              <span class="board-badge">2 帖</span>
+            </div>
+            <p>发布或讨论 Shell、Python、PHP、Node.js 等脚本与工程实现方案。</p>
+          </a>
+                  <a class="board-card" href="https://www.open-claw.ink/t/showcase">
+            <div class="board-top">
+              <h3>项目展示</h3>
+              <span class="board-badge">22 帖</span>
+            </div>
+            <p>展示你的论坛、工具、Agent 产品、自动化系统与技术创作项目。</p>
+          </a>
+              </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container quick-actions">
+      <div class="value-card">
+        <h3>高质量讨论</h3>
+        <p>聚焦配置、调试、部署、工作流与实际项目问题，尽量减少空泛灌水，让信息密度更高。</p>
+      </div>
+      <div class="value-card">
+        <h3>开放分享</h3>
+        <p>鼓励分享脚本、提示词、自动化链路、踩坑记录和可复用经验，让论坛逐渐长成真正的知识沉淀区。</p>
+      </div>
+      <div class="value-card">
+        <h3>长期沉淀</h3>
+        <p>不只追求即时热度，也强调后续还能被搜索、被复用、被继续补充更新的长期价值。</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-meta"><span>© 2026 OpenClaw 中文社区</span><span class="footer-beian">粤ICP备2026026993号</span></div>
+      <div class="footer-links">
+        <a href="https://www.open-claw.ink">进入论坛</a>
+        <a href="https://www.open-claw.ink/t/openclaw">OpenClaw 交流</a>
+        <a href="https://www.open-claw.ink/t/ai-agent">AI Agent 实战</a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      var tabs=document.querySelectorAll('[data-qs-tab]');
+      var panels=document.querySelectorAll('[data-qs-panel]');
+      tabs.forEach(function(tab){
+        tab.addEventListener('click',function(){
+          var key=tab.getAttribute('data-qs-tab');
+          tabs.forEach(function(t){t.classList.remove('active')});
+          panels.forEach(function(p){p.classList.remove('active')});
+          tab.classList.add('active');
+          var panel=document.querySelector('[data-qs-panel="'+key+'"]');
+          if(panel) panel.classList.add('active');
+        });
+      });
+
+      var osButtons=document.querySelectorAll('[data-qs-os]');
+      var osCode=document.querySelector('[data-qs-os-code]');
+      var osCopy=document.querySelector('[data-qs-copy]');
+      var osComment=document.querySelector('[data-qs-os-comment]');
+      var unixCmd='curl -fsSL https://openclaw.ai/install.sh | bash';
+      var winCmd='powershell -c "irm https://openclaw.ai/install.ps1 | iex"';
+
+      osButtons.forEach(function(btn){
+        btn.addEventListener('click',function(){
+          var os=btn.getAttribute('data-qs-os');
+          osButtons.forEach(function(b){b.classList.remove('active')});
+          btn.classList.add('active');
+          if(os==='windows'){
+            if(osCode) osCode.textContent=winCmd;
+            if(osCopy) osCopy.setAttribute('data-copy', winCmd);
+            if(osComment) osComment.textContent='# Windows PowerShell 一键安装';
+          }else{
+            if(osCode) osCode.textContent=unixCmd;
+            if(osCopy) osCopy.setAttribute('data-copy', unixCmd);
+            if(osComment) osComment.textContent='# 一条命令快速安装，适合大多数用户';
+          }
+        });
+      });
+
+      document.querySelectorAll('.quickstart-copy').forEach(function(btn){
+        btn.addEventListener('click',async function(){
+          var val=btn.getAttribute('data-copy')||'';
+          var old=btn.textContent;
+          try{
+            await navigator.clipboard.writeText(val);
+            btn.textContent='已复制';
+          }catch(e){
+            btn.textContent='复制失败';
+          }
+          setTimeout(function(){ btn.textContent=old; }, 1200);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

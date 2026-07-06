@@ -1,0 +1,45 @@
+﻿{
+  "schema": "wechat-commands/v2",
+  "description": "wechat command bridge",
+  "commands": [
+    {
+      "id": "cmd-213532",
+      "type": "screenshot",
+      "status": "done",
+      "params": {},
+      "createdAt": "2026-07-03T21:35:32.938773",
+      "startedAt": "2026-07-03T21:35:35.882476",
+      "result": {
+        "path": "D:\\OpenClaw\\data\\.openclaw\\workspace\\screenshots\\screen-20260703-213536.png",
+        "size": "1920x1080"
+      },
+      "completedAt": "2026-07-03T21:35:36.167044"
+    },
+    {
+      "id": "cmd-215732",
+      "type": "screenshot",
+      "status": "done",
+      "params": {},
+      "createdAt": "2026-07-03T21:57:32.191789",
+      "startedAt": "2026-07-03T21:57:36.536384",
+      "result": {
+        "path": "D:\\OpenClaw\\data\\.openclaw\\workspace\\screenshots\\screen-20260703-215736.png",
+        "size": "1920x1080"
+      },
+      "completedAt": "2026-07-03T21:57:36.692615"
+    },
+    {
+      "id": "cmd-215850",
+      "type": "screenshot",
+      "status": "done",
+      "params": {},
+      "createdAt": "2026-07-03T21:58:50.224872",
+      "startedAt": "2026-07-03T21:58:51.735885",
+      "result": {
+        "path": "D:\\OpenClaw\\data\\.openclaw\\workspace\\screenshots\\screen-20260703-215851.png",
+        "size": "1920x1080"
+      },
+      "completedAt": "2026-07-03T21:58:52.233981"
+    }
+  ]
+}

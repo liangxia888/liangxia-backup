@@ -1,0 +1,31 @@
+{
+  "schema": "wechat-commands/v1",
+  "description": "老板从微信发指令的入口文件。bridge 脚本每30秒轮询。",
+  "howToUse": "在 commands 数组里加一个对象，status 设为 pending，type 可选 screenshot/exec/click/type/script",
+  "examples": [
+    {
+      "id": "cmd-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {},
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    },
+    {
+      "id": "cmd-002",
+      "type": "exec",
+      "status": "pending",
+      "params": {
+        "command": "Get-Process | Select-Object -First 5"
+      },
+      "createdAt": "2026-07-03T21:30:00+08:00"
+    }
+  ],
+  "commands": [
+    {
+      "id": "test-001",
+      "type": "screenshot",
+      "status": "pending",
+      "params": {}
+    }
+  ]
+}

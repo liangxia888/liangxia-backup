@@ -1,0 +1,1 @@
+JSON.stringify(Array.from(document.querySelectorAll("a")).filter(function(a){return a.href.indexOf("/d/")>=0;}).slice(0,8).map(function(a){return a.href;}))

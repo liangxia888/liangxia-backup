@@ -1,70 +1,29 @@
-# 敏感/不应版本控制内容
-.clawhub/
-.openclaw/
+# Ignore
+__pycache__/
+node_modules/
 .env
-.learnings/
-
-# 老板隐私保护
-passwords.md
-passwords/
-*.env
-
-# 子项目独立仓库
-binance-quant/
-ai-drama-studio/
-WeChatRobot/
-高考志愿/
-skills/
-
-# 系统文件
-Thumbs.db
-.DS_Store
-
-# 编辑器
-.vscode/
-.idea/
-*.swp
-*~
-
-# 临时文件
 *.log
-*.tmp
-*.bak
-cache/
+.DS_Store
+Thumbs.db
+.cache/
+.venv/
+venv/
+.idea/
+.vscode/
 
-# 大文件 / 可执行文件
-*.exe
-*.msi
-*.dmg
-*.zip
-*.tar.gz
+# Big data
+binance-quant/node_modules/
+ai-drama-studio/output/
+ai-drama-studio/cache/
+freellmapi/server/data/
+*.pyc
+*.pyd
 
-# 截图（避免污染仓库）
-*.png
-installer.png
-installer2.png
-installer3.png
-leave-form.png
-mouse-demo.png
-screenshot*.png
-ss*.png
-xianyu-*.png
-wps-*.png
-debug.log
+# Don't commit secrets/secrets backup
+secrets/
+*.key
+*.pem
 
-# Office文档
-*.docx
-*.xlsx
-
-# HTML缓存
-sina_fc3d.html
-
-# 数据缓存
-data/cache/
-
-# 配置文件含密钥
-config/api_keys.env
-
-# 已知非业务文件
-state/
-logs/
+# Don't commit large model weights
+*.bin
+*.safetensors

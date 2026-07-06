@@ -1,0 +1,6 @@
+﻿=== Narrow Distance Analysis Results ===
+Date: 2026-06-10 01:26
+Data: 150 periods
+Backtest hit rate: 8.3%
+
+Best patterns:

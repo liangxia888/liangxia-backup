@@ -1,0 +1,41 @@
+﻿{
+  "optimizations": [
+    {
+      "name": "prompt_cache",
+      "est_savings": "30-50%",
+      "effort": "low",
+      "owner": "凉夏",
+      "due": "T1完成"
+    },
+    {
+      "name": "claude-mem",
+      "est_savings": "80-90%",
+      "effort": "medium",
+      "owner": "T5",
+      "due": "02:00"
+    },
+    {
+      "name": "openviking",
+      "est_savings": "50-70%",
+      "effort": "medium",
+      "owner": "T5",
+      "due": "02:00"
+    },
+    {
+      "name": "short_heartbeat_no_llm",
+      "est_savings": "5-10%",
+      "effort": "low",
+      "owner": "done",
+      "due": "已实现"
+    },
+    {
+      "name": "precision_routing",
+      "est_savings": "20-30%",
+      "effort": "low",
+      "owner": "done",
+      "due": "v2.1已实现"
+    }
+  ],
+  "target_savings": "96%",
+  "current_savings_estimate": "5-10%"
+}
